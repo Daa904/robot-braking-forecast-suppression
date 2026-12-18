@@ -1,0 +1,90 @@
+{
+  "ranks": {
+    "raw": 1087545,
+    "full": 253268,
+    "codes": "80f426bda0d3f87842b997047929e3c59a260167502fc5eb9f1bb67a2b8ea68f"
+  },
+  "actions": {
+    "executed_comparisons": 547039488,
+    "events": 9366
+  },
+  "risk": {
+    "identities": 384,
+    "direct": 318444,
+    "thresholds": [
+      {
+        "name": "base",
+        "changed": 0
+      },
+      {
+        "name": "u1",
+        "changed": 10
+      },
+      {
+        "name": "v0",
+        "changed": 24
+      },
+      {
+        "name": "g2",
+        "changed": 8
+      },
+      {
+        "name": "u2",
+        "changed": 12
+      },
+      {
+        "name": "g3",
+        "changed": 6
+      },
+      {
+        "name": "v1",
+        "changed": 18
+      },
+      {
+        "name": "u3",
+        "changed": 12
+      },
+      {
+        "name": "g4",
+        "changed": 4
+      },
+      {
+        "name": "v2",
+        "changed": 12
+      },
+      {
+        "name": "v3",
+        "changed": 24
+      },
+      {
+        "name": "g22",
+        "changed": 6
+      },
+      {
+        "name": "v4",
+        "changed": 24
+      },
+      {
+        "name": "u4",
+        "changed": 10
+      },
+      {
+        "name": "u5",
+        "changed": 6
+      },
+      {
+        "name": "end",
+        "changed": 0
+      },
+      {
+        "name": ".455",
+        "changed": 0
+      }
+    ]
+  },
+  "prefix": {
+    "replaced": 3442221,
+    "infos": 26537
+  },
+  "program": "38ff30639749b9080af48a2a52070c4b36dd34dc3656a357c0bb6845c23b5eb4"
+}

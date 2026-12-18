@@ -1,0 +1,60 @@
+{
+  "sizes": {
+    "119": 162,
+    "123": 165,
+    "125": 169
+  },
+  "cap_checks": 14880,
+  "old_breakpoints": 100,
+  "local_program": "c186e34c54057353a78b28c963ecb89b94d865f67272ac23f01534d6abd76e6a",
+  "extra_trials": [
+    {
+      "active": 358,
+      "checked": 287980,
+      "tied": 6,
+      "one_optimum": [
+        28,
+        30,
+        30,
+        30
+      ],
+      "upper_pct": 1.3679993053346704
+    },
+    {
+      "active": 384,
+      "checked": 138415,
+      "tied": 1,
+      "one_optimum": [
+        23,
+        23,
+        23,
+        23
+      ],
+      "upper_pct": 1.3670347855566223
+    },
+    {
+      "active": 445,
+      "checked": 5984,
+      "tied": 3,
+      "one_optimum": [
+        7,
+        8,
+        8,
+        8
+      ],
+      "upper_pct": 1.3650256935120841
+    },
+    {
+      "active": 473,
+      "checked": 20,
+      "tied": 3,
+      "one_optimum": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "upper_pct": 1.3642939330379953
+    }
+  ]
+}

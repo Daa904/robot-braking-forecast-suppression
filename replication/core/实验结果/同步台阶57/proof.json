@@ -1,0 +1,19 @@
+{
+  "early": {
+    "rejected": 13948,
+    "dominated": 452
+  },
+  "late": {
+    "needed": "31461/1045000",
+    "sufficient": "11387/380000"
+  },
+  "levels": 100,
+  "sha256": "1fb1d1e21b81b059a85a2159298cba0f15cfbe8ed18f47245228b63d0b0497bd",
+  "inputs": {
+    "stair.py": "a1d1139c77b084a1c87526b432b99a8da7d64bb0d9a85c00e17096a5a5905fe4",
+    "sync.py": "ef10c080bde50e494bc1b57bc56e13f7bd913faf82b948a97b4ed7297a1e3897",
+    "partial.py": "46f49f7b7e3dec418af9cf28f502a5eb91fe81578bbd73aa0e450682ad649e10",
+    "\u65b9\u6848.md": "c92d832de2b3586c1e53347a39abadc9cb261114734ad6585d60b4dc4c611a06",
+    "certificate.json": "29b08d2b4e204860c8663d5a3106f981e88c4060d09c5403856caf14739cb0de"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "moved": 45,
+  "rows": [
+    {
+      "group": 1,
+      "targets": [
+        3,
+        4,
+        3
+      ],
+      "worst": [
+        3,
+        4,
+        3
+      ],
+      "total": 7310,
+      "peak": 24
+    },
+    {
+      "group": 2,
+      "targets": [
+        2,
+        4,
+        4
+      ],
+      "worst": [
+        2,
+        4,
+        4
+      ],
+      "total": 717,
+      "peak": 24
+    },
+    {
+      "group": 3,
+      "targets": [
+        5,
+        2,
+        4
+      ],
+      "worst": [
+        5,
+        2,
+        4
+      ],
+      "total": 870,
+      "peak": 24
+    },
+    {
+      "group": 4,
+      "targets": [
+        2,
+        4,
+        4
+      ],
+      "worst": [
+        2,
+        4,
+        4
+      ],
+      "total": 26,
+      "peak": 24
+    },
+    {
+      "group": 5,
+      "targets": [
+        4,
+        3,
+        3
+      ],
+      "worst": [
+        4,
+        3,
+        3
+      ],
+      "total": 105,
+      "peak": 23
+    },
+    {
+      "group": 6,
+      "targets": [
+        4,
+        4,
+        2
+      ],
+      "worst": [
+        4,
+        4,
+        2
+      ],
+      "total": 3063,
+      "peak": 24
+    },
+    {
+      "group": 7,
+      "targets": [
+        4,
+        3,
+        3
+      ],
+      "worst": [
+        4,
+        3,
+        3
+      ],
+      "total": 304,
+      "peak": 23
+    }
+  ],
+  "exceptions": []
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "71865265988b8528f20f896355c743d4c41f067659268eabbacf944fefaa13e3",
+  "program": "00fb63078552c994b978ec259af614db620a6df75836451a68f7fc19e73da3d0",
+  "pairs": "e54a935189e80cb7baf8cd9508e00d3c847e2edd33fd080e77a22a71740275b7",
+  "checks": {
+    "placements": 64,
+    "transcripts": 1,
+    "action_word_checks": 32768,
+    "webots_rows": 3072,
+    "active_high_ms": 42,
+    "active_low_ms": "144/7",
+    "quiet_ms": "135/7",
+    "no_bit_randomized": "50421/16000000",
+    "no_bit_deterministic": "7203/2000000",
+    "all_omit_worst": "512/15625",
+    "fixed_bill": "448/15625"
+  }
+}

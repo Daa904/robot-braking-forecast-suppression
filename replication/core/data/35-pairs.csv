@@ -1,0 +1,13 @@
+pair,field,smaller,equal,larger
+H-E,count,0,524288,0
+H-E,risk,0,524288,0
+R-H,count,121,518102,6065
+R-H,risk,6149,517897,242
+L-H,count,61,521103,3124
+L-H,risk,3179,520979,130
+L-R,count,3172,521031,85
+L-R,risk,136,520892,3260
+H2-H,count,40,521157,3091
+H2-H,risk,3131,521031,126
+H3-H,count,105,520862,3321
+H3-H,risk,3447,520689,152

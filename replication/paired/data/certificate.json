@@ -1,0 +1,14 @@
+{
+  "denominator": 260642000000,
+  "protocol": "26d74d0d60bae4ad50c325e6d100b7694dd6e921fec6b851775942e4eac65b88",
+  "program": "b67a3c03886136dd69abc165012ab44a19d67169931e718bfc49a469c0ec2f8f",
+  "input_zip": "6d25490a29bf9341b66f54e0a7beabbffb54eb81afc14aec1fc04159d0275a86",
+  "tests": 516,
+  "grid_combinations": 482056,
+  "paired_rows": 18432,
+  "forecasts": [
+    290739,
+    587383,
+    997749
+  ]
+}

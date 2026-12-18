@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve every archived byte on checkout and in source archives.
+replication/** -text -ident -filter -export-subst
+*.z binary

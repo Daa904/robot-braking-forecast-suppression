@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this release if you reuse the software or data."
+title: "Causal Forecast Suppression for Robot Braking over Erasure Channels"
+type: software
+authors:
+  - family-names: Da
+    given-names: Zhijie
+  - family-names: Li
+    given-names: Mingxuan
+  - family-names: Zeng
+    given-names: Xutong
+version: "1.0.0"
+date-released: 2026-12-19
+repository-code: "https://github.com/Daa904/robot-braking-forecast-suppression"
+url: "https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0

@@ -1,0 +1,28 @@
+{
+  "enumerated": {
+    "queries": 4416,
+    "tight": 3784
+  },
+  "hashes": {
+    "certificate.json": "fb3b033553fa00be53fa10131eb6a626856235c3b308fcfe2e3d64c4a63a5ea9",
+    "partial.py": "46f49f7b7e3dec418af9cf28f502a5eb91fe81578bbd73aa0e450682ad649e10",
+    "sync.py": "ef10c080bde50e494bc1b57bc56e13f7bd913faf82b948a97b4ed7297a1e3897",
+    "\u65b9\u6848.md": "3d2b8cbc6bd423398cef2c27bb2aafcb723b8830057473fd1af76a7cccc41202"
+  },
+  "primal": {
+    "queries": 960,
+    "vertices": 65
+  },
+  "saturation": 48,
+  "sharp": {
+    "bad": "147/11875",
+    "bound": 278,
+    "eight": "5677/190000",
+    "fifth": "3223/106875",
+    "grid": 48,
+    "histories": 162,
+    "nine": "3223/106875",
+    "old_third": "3993/133000",
+    "sixth": "11545313/342000000"
+  }
+}
