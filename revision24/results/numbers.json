@@ -1,0 +1,92 @@
+{
+  "paired": {
+    "sends_per1000": {
+      "mean": 1.8787384033203125,
+      "paired_t": [
+        1.771852507470264,
+        1.985624299170361
+      ],
+      "bootstrap": [
+        1.7776489257812498,
+        1.982825142996652
+      ],
+      "all_64_positive": true,
+      "replicates_positive": 50000
+    },
+    "avoided_per_million": {
+      "mean": 5.4631359575676175,
+      "paired_t": [
+        4.449126839649199,
+        6.477145075486036
+      ],
+      "bootstrap": [
+        4.545790085555668,
+        6.463775973798592
+      ],
+      "all_64_positive": true,
+      "replicates_positive": 50000
+    },
+    "bootstrap_seed": 12200000151,
+    "unit": "paired 8192-case batch",
+    "batches": 64,
+    "resamples": 50000,
+    "tail_probabilities": [
+      0.003125,
+      0.996875
+    ],
+    "n_higher_risk": 130,
+    "n_lower_risk": 3179
+  },
+  "rates": {
+    "L_overhead_pct": 0.20399456566761104,
+    "L_risk_drop_pct": 0.4042886407851294,
+    "competitive_decrease_pct": 14.28571428571429,
+    "L_savings_pct": 25.917720210744545,
+    "n_positive": 181991,
+    "pct_matches": {
+      "H": 99.76921935700118,
+      "R": 96.43883488743948,
+      "L": 98.05265095526701
+    },
+    "D70_over_n": 26509,
+    "D70_over_pct": 5.056190490722656,
+    "D70_minus_L_per1000": 0.507354736328125,
+    "D70_overhead_vs_L_pct": 0.05497673822598692
+  },
+  "tail": {
+    "conditional_pct_above_ms": {
+      "40": 90.24448057703863,
+      "100": 58.106374448224784,
+      "250": 12.709683183678141
+    },
+    "mean_when_late_ms": 139.61883043501152,
+    "peak_ms": 749.2864072886833,
+    "clock": "model first event",
+    "condition": "L, all approaches, delay > 20 ms"
+  },
+  "target_range": {
+    "forecasts": 3145728,
+    "above_19": 0,
+    "largest": {
+      "seed": 12107400250,
+      "batch": 37,
+      "input": 3527,
+      "slot": 6,
+      "maximum_s": 10.610753377395284,
+      "n_above_19": 0
+    }
+  },
+  "opening": {
+    "advances_ms": [
+      13.636363636363637,
+      13.636363636363637,
+      32.72727272727273
+    ],
+    "one_at_time": [
+      "0",
+      "0",
+      "19/8000"
+    ],
+    "omit_all": "19/20"
+  }
+}

@@ -1,0 +1,5954 @@
+[
+  {
+    "batch": 0,
+    "seed": 12100000139,
+    "n": 8192,
+    "masks": "55863018776fd5b699ab9512c0b18e7f56ef231d1d7b49197c504a45f88144e1",
+    "positive": 2893,
+    "min_sends": 7741,
+    "outcome": {
+      "A": {
+        "sent": 12840233,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1266,
+        "max_ratio_60": 363300,
+        "zero_sends": 220402
+      },
+      "H": {
+        "sent": 9385250,
+        "mass": 3653601805573377,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2884,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9450644,
+        "mass": 3623197154452911,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2830,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9455488,
+        "mass": 3575106191822907,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2826,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9434036,
+        "mass": 3611273785074471,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2775,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9405272,
+        "mass": 3636230190224115,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2775,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9406356,
+        "mass": 3633075670843041,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2827,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 54,
+      "F_cost_below_L": 57,
+      "F_risk_above_L": 63,
+      "F_risk_below_L": 53
+    }
+  },
+  {
+    "batch": 1,
+    "seed": 12100200142,
+    "n": 8192,
+    "masks": "28175022136f0d2e7fb9cb917711f2a456fb0913afa6d9bf76b63383a04044b6",
+    "positive": 2813,
+    "min_sends": 7354,
+    "outcome": {
+      "A": {
+        "sent": 12021597,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1333,
+        "max_ratio_60": 435960,
+        "zero_sends": 236145
+      },
+      "H": {
+        "sent": 8917804,
+        "mass": 3235154724964575,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2803,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8963822,
+        "mass": 3222352386880536,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2765,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8972299,
+        "mass": 3166984062882255,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2758,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8954307,
+        "mass": 3202280916048141,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2721,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8932785,
+        "mass": 3221663161767657,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2721,
+        "max_ratio_60": 104730,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8932682,
+        "mass": 3224912313179721,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2764,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 44,
+      "F_cost_below_L": 41,
+      "F_risk_above_L": 43,
+      "F_risk_below_L": 47
+    }
+  },
+  {
+    "batch": 2,
+    "seed": 12100400145,
+    "n": 8192,
+    "masks": "6f99b3151acdb62b48b8b9a5929d6593ce681c9d76505dc5836e30137e84ee50",
+    "positive": 2868,
+    "min_sends": 7601,
+    "outcome": {
+      "A": {
+        "sent": 12475722,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1319,
+        "max_ratio_60": 363300,
+        "zero_sends": 240989
+      },
+      "H": {
+        "sent": 9219343,
+        "mass": 3528463211678118,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2856,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9275049,
+        "mass": 3512568719393979,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2810,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9260517,
+        "mass": 3490043028523968,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2822,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9252905,
+        "mass": 3507456135388014,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2774,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9233117,
+        "mass": 3519841810426110,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2774,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9236470,
+        "mass": 3520312842992904,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2808,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 35,
+      "F_cost_below_L": 51,
+      "F_risk_above_L": 49,
+      "F_risk_below_L": 39
+    }
+  },
+  {
+    "batch": 3,
+    "seed": 12100600148,
+    "n": 8192,
+    "masks": "478a4b10699cc7d9b12b926a80f6a37fba106af64a1600ead58a37ab1d7e5d37",
+    "positive": 2820,
+    "min_sends": 7482,
+    "outcome": {
+      "A": {
+        "sent": 12267430,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1300,
+        "max_ratio_60": 435960,
+        "zero_sends": 243411
+      },
+      "H": {
+        "sent": 9066757,
+        "mass": 3332992039310157,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2815,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9117619,
+        "mass": 3320274579724452,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2773,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9122463,
+        "mass": 3273088997798277,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2769,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9105163,
+        "mass": 3303685747352007,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2727,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9082519,
+        "mass": 3320964601570107,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2727,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9082673,
+        "mass": 3329222651647887,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2772,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 45,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 44,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 4,
+    "seed": 12100800151,
+    "n": 8192,
+    "masks": "a5ab2555c8d201977320b2cb995531730642d679b01c4d0ffef5224f544df0f5",
+    "positive": 2837,
+    "min_sends": 7593,
+    "outcome": {
+      "A": {
+        "sent": 12278329,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1323,
+        "max_ratio_60": 363300,
+        "zero_sends": 180439
+      },
+      "H": {
+        "sent": 9204811,
+        "mass": 3501040307658873,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2829,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9252040,
+        "mass": 3485584752545574,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2790,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9256884,
+        "mass": 3470698651130823,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2786,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9240622,
+        "mass": 3483620867685909,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2749,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9219508,
+        "mass": 3493891288941645,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2749,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9220381,
+        "mass": 3495556428514479,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2790,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 41,
+      "F_cost_below_L": 42,
+      "F_risk_above_L": 41,
+      "F_risk_below_L": 43
+    }
+  },
+  {
+    "batch": 5,
+    "seed": 12101000154,
+    "n": 8192,
+    "masks": "3016175f1dc08009c1b440ea3c9205a7842a5eda0ae3a4fc9fc762d3dfddc160",
+    "positive": 2780,
+    "min_sends": 7332,
+    "outcome": {
+      "A": {
+        "sent": 12129376,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1263,
+        "max_ratio_60": 363300,
+        "zero_sends": 245833
+      },
+      "H": {
+        "sent": 8887529,
+        "mass": 3393647954100390,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2773,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8929914,
+        "mass": 3385585718812668,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2738,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8935969,
+        "mass": 3367773908624160,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2733,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8920399,
+        "mass": 3380255581671228,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2698,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8901019,
+        "mass": 3388151662525416,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2698,
+        "max_ratio_60": 98340,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8899985,
+        "mass": 3391292887246098,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2737,
+        "max_ratio_60": 96880,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 40,
+      "F_cost_below_L": 36,
+      "F_risk_above_L": 38,
+      "F_risk_below_L": 38
+    }
+  },
+  {
+    "batch": 6,
+    "seed": 12101200157,
+    "n": 8192,
+    "masks": "dc88989d30ae8423cd8c78917fc5817609ed91aeeb9ed515525ddfac89c4c65a",
+    "positive": 2867,
+    "min_sends": 7636,
+    "outcome": {
+      "A": {
+        "sent": 12496309,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1322,
+        "max_ratio_60": 363300,
+        "zero_sends": 222824
+      },
+      "H": {
+        "sent": 9256884,
+        "mass": 3532354295006376,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2859,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9316223,
+        "mass": 3505836898907721,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2810,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9325911,
+        "mass": 3468797679924486,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2802,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9303421,
+        "mass": 3497539346800236,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2758,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9275983,
+        "mass": 3518066079268596,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2758,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9277125,
+        "mass": 3518938830402966,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2809,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 52,
+      "F_cost_below_L": 51,
+      "F_risk_above_L": 48,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 7,
+    "seed": 12101400160,
+    "n": 8192,
+    "masks": "06c6169e5bbe7aaa37701545bef2a44ebab8b9a49b92972af8476269ab4a76d0",
+    "positive": 2872,
+    "min_sends": 7553,
+    "outcome": {
+      "A": {
+        "sent": 12418805,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1301,
+        "max_ratio_60": 363300,
+        "zero_sends": 208292
+      },
+      "H": {
+        "sent": 9149105,
+        "mass": 3604043729694135,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2870,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9204811,
+        "mass": 3583998457458069,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2824,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9221765,
+        "mass": 3564989692307085,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2810,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9196161,
+        "mass": 3581579064460809,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2767,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9168417,
+        "mass": 3594824127199533,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2767,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9166751,
+        "mass": 3599457150647259,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2823,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 56,
+      "F_cost_below_L": 47,
+      "F_risk_above_L": 49,
+      "F_risk_below_L": 60
+    }
+  },
+  {
+    "batch": 8,
+    "seed": 12101600163,
+    "n": 8192,
+    "masks": "7f1aa609d85162a671c7bc235e45fffcfd2fde4a18712eb9bd4baf554253b523",
+    "positive": 2839,
+    "min_sends": 7588,
+    "outcome": {
+      "A": {
+        "sent": 12436970,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1299,
+        "max_ratio_60": 363300,
+        "zero_sends": 226457
+      },
+      "H": {
+        "sent": 9199967,
+        "mass": 3582110611873836,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2830,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9264150,
+        "mass": 3523941084965427,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2779,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9261728,
+        "mass": 3468385529371266,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2780,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9244774,
+        "mass": 3516751425970332,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2731,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9218356,
+        "mass": 3555286899740028,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2731,
+        "max_ratio_60": 115380,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9219862,
+        "mass": 3545765010709962,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2777,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 50,
+      "F_cost_below_L": 54,
+      "F_risk_above_L": 60,
+      "F_risk_below_L": 49
+    }
+  },
+  {
+    "batch": 9,
+    "seed": 12101800166,
+    "n": 8192,
+    "masks": "f53410209e72b1ae6aea9fdc7b857caa1f2eb969260a298c4a2ec9b3dd56b476",
+    "positive": 2849,
+    "min_sends": 7607,
+    "outcome": {
+      "A": {
+        "sent": 12371576,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1313,
+        "max_ratio_60": 435960,
+        "zero_sends": 180439
+      },
+      "H": {
+        "sent": 9219343,
+        "mass": 3439121711639250,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2843,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9265361,
+        "mass": 3415167669010608,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2805,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9268994,
+        "mass": 3391953907271790,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2802,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9253770,
+        "mass": 3412062926159298,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2768,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9233472,
+        "mass": 3428016660950946,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2768,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9235432,
+        "mass": 3432082006731318,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2804,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 37,
+      "F_cost_below_L": 41,
+      "F_risk_above_L": 40,
+      "F_risk_below_L": 40
+    }
+  },
+  {
+    "batch": 10,
+    "seed": 12102000169,
+    "n": 8192,
+    "masks": "eb5abafa9f144a04b847acd319a34cf830cd9038b8547fce175d8a7c332d1b9c",
+    "positive": 2780,
+    "min_sends": 7473,
+    "outcome": {
+      "A": {
+        "sent": 12269852,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1234,
+        "max_ratio_60": 435960,
+        "zero_sends": 237356
+      },
+      "H": {
+        "sent": 9055858,
+        "mass": 3431865437674338,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2775,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9100665,
+        "mass": 3411557435285034,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2739,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9134573,
+        "mass": 3320685464184438,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2710,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9102395,
+        "mass": 3378414591210294,
+        "peak": 9214828046865,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2677,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9074957,
+        "mass": 3409928963113950,
+        "peak": 9219147488397,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2677,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9070909,
+        "mass": 3416908080446784,
+        "peak": 9214828046865,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2736,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 60,
+      "F_cost_below_L": 39,
+      "F_risk_above_L": 38,
+      "F_risk_below_L": 61
+    }
+  },
+  {
+    "batch": 11,
+    "seed": 12102200172,
+    "n": 8192,
+    "masks": "2b83b6c7bf7d3c56a84814f49d3f9e1c90734a89e44d4a51db05a90ff1d102f9",
+    "positive": 2861,
+    "min_sends": 7675,
+    "outcome": {
+      "A": {
+        "sent": 12377631,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1351,
+        "max_ratio_60": 363300,
+        "zero_sends": 196182
+      },
+      "H": {
+        "sent": 9308957,
+        "mass": 3336611238106272,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2850,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9346498,
+        "mass": 3324708598009260,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2818,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9359819,
+        "mass": 3309300828097362,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2808,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9341481,
+        "mass": 3321506022360450,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2776,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9322305,
+        "mass": 3330411987713478,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2776,
+        "max_ratio_60": 136800,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9320721,
+        "mass": 3331053048364380,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2816,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 42,
+      "F_cost_below_L": 35,
+      "F_risk_above_L": 36,
+      "F_risk_below_L": 43
+    }
+  },
+  {
+    "batch": 12,
+    "seed": 12102400175,
+    "n": 8192,
+    "masks": "26653279981fd02879f2b41b32a768fb1a1be2e049fb3a45dd481df59624868e",
+    "positive": 2838,
+    "min_sends": 7464,
+    "outcome": {
+      "A": {
+        "sent": 12277118,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1272,
+        "max_ratio_60": 363300,
+        "zero_sends": 201026
+      },
+      "H": {
+        "sent": 9047381,
+        "mass": 3613092573691125,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2831,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9117619,
+        "mass": 3561796548706851,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2774,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9118830,
+        "mass": 3489234217145355,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2772,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9098070,
+        "mass": 3545354413747431,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2719,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9068184,
+        "mass": 3585292519610187,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2719,
+        "max_ratio_60": 106860,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9069179,
+        "mass": 3578019902688381,
+        "peak": 8678452017690,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 8678452017690,
+        "matches": 2774,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 56,
+      "F_cost_below_L": 58,
+      "F_risk_above_L": 65,
+      "F_risk_below_L": 59
+    }
+  },
+  {
+    "batch": 13,
+    "seed": 12102600178,
+    "n": 8192,
+    "masks": "706ba02fec59d05ae098e2ff1ff96ba942eb9dfdb6ce3c7cb0a18a2694017912",
+    "positive": 2950,
+    "min_sends": 7827,
+    "outcome": {
+      "A": {
+        "sent": 12780894,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1348,
+        "max_ratio_60": 363300,
+        "zero_sends": 209503
+      },
+      "H": {
+        "sent": 9488185,
+        "mass": 3617055327270294,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2942,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9545102,
+        "mass": 3587613249312561,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2896,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9549946,
+        "mass": 3544768022607924,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2891,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9530916,
+        "mass": 3577663031569926,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2851,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9505722,
+        "mass": 3600888546953958,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2851,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9506696,
+        "mass": 3594399262078056,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2896,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 46,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 50,
+      "F_risk_below_L": 46
+    }
+  },
+  {
+    "batch": 14,
+    "seed": 12102800181,
+    "n": 8192,
+    "masks": "d7f380726aca044d3197dbf9a24df9712a4962ef1a06d9bc2267fa47b5d9eccc",
+    "positive": 2775,
+    "min_sends": 7364,
+    "outcome": {
+      "A": {
+        "sent": 12017964,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1289,
+        "max_ratio_60": 363300,
+        "zero_sends": 216769
+      },
+      "H": {
+        "sent": 8927492,
+        "mass": 3454386007845381,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2767,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8966244,
+        "mass": 3437695272411708,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2735,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8989253,
+        "mass": 3374834835971991,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2716,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8965033,
+        "mass": 3415523866918593,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2691,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8942899,
+        "mass": 3438436805499705,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2691,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8942543,
+        "mass": 3440123910638823,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2733,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 42,
+      "F_cost_below_L": 35,
+      "F_risk_above_L": 37,
+      "F_risk_below_L": 45
+    }
+  },
+  {
+    "batch": 15,
+    "seed": 12103000184,
+    "n": 8192,
+    "masks": "98586bb686974bd9ed5011cae039896a49d4825ee39bad629aaf1571e0fd0d70",
+    "positive": 2782,
+    "min_sends": 7449,
+    "outcome": {
+      "A": {
+        "sent": 12079725,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1309,
+        "max_ratio_60": 435960,
+        "zero_sends": 219191
+      },
+      "H": {
+        "sent": 9026794,
+        "mass": 3195538848454428,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2777,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9087344,
+        "mass": 3157227166839795,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2727,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9086133,
+        "mass": 3108709671259878,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2728,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9069525,
+        "mass": 3147380149195440,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2684,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9044331,
+        "mass": 3175774295579352,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2684,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9048765,
+        "mass": 3171822504086910,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2724,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 40,
+      "F_cost_below_L": 55,
+      "F_risk_above_L": 54,
+      "F_risk_below_L": 42
+    }
+  },
+  {
+    "batch": 16,
+    "seed": 12103200187,
+    "n": 8192,
+    "masks": "c80a3a9280ccb818c5d38c704423f771f4dd9e843acd1fc2cd188c555cccc965",
+    "positive": 2844,
+    "min_sends": 7546,
+    "outcome": {
+      "A": {
+        "sent": 12257742,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1357,
+        "max_ratio_60": 363300,
+        "zero_sends": 221613
+      },
+      "H": {
+        "sent": 9150316,
+        "mass": 3339071259072801,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2834,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9201178,
+        "mass": 3308280452622180,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2793,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9213288,
+        "mass": 3278152149094431,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2782,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9191836,
+        "mass": 3304165695810465,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2738,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9167356,
+        "mass": 3324745854496929,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2738,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9165713,
+        "mass": 3325181316420405,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2792,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 56,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 45,
+      "F_risk_below_L": 58
+    }
+  },
+  {
+    "batch": 17,
+    "seed": 12103400190,
+    "n": 8192,
+    "masks": "cb0dbdede403307dcb0fd2e722bdd493eafa98763ef02e0a2b51a6d8c170411c",
+    "positive": 2841,
+    "min_sends": 7493,
+    "outcome": {
+      "A": {
+        "sent": 12386108,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1254,
+        "max_ratio_60": 363300,
+        "zero_sends": 238567
+      },
+      "H": {
+        "sent": 9078867,
+        "mass": 3627171324752745,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2837,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9143050,
+        "mass": 3624222007433475,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2784,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9146683,
+        "mass": 3567285490291425,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2781,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9126269,
+        "mass": 3600663305035245,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2732,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9098321,
+        "mass": 3616292310880245,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2732,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9099454,
+        "mass": 3617625927043845,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2783,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 51,
+      "F_cost_below_L": 55,
+      "F_risk_above_L": 55,
+      "F_risk_below_L": 55
+    }
+  },
+  {
+    "batch": 18,
+    "seed": 12103600193,
+    "n": 8192,
+    "masks": "87072b2e93b476f321c2544c81a0a20a924680aa8e4137476c84417b5159142e",
+    "positive": 2866,
+    "min_sends": 7654,
+    "outcome": {
+      "A": {
+        "sent": 12573813,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1293,
+        "max_ratio_60": 363300,
+        "zero_sends": 233723
+      },
+      "H": {
+        "sent": 9277471,
+        "mass": 3538496337553233,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2860,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9333177,
+        "mass": 3506526547802775,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2814,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9346498,
+        "mass": 3460436677005420,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2803,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9322970,
+        "mass": 3495907971675468,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2762,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9296144,
+        "mass": 3521017875256578,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2762,
+        "max_ratio_60": 136800,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9296501,
+        "mass": 3516018046893018,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2811,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 52,
+      "F_cost_below_L": 49,
+      "F_risk_above_L": 54,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 19,
+    "seed": 12103800196,
+    "n": 8192,
+    "masks": "979c838d8fd5aad56be3acb48624bf215ddb4d86935b17d3c8a3f2afd262dff8",
+    "positive": 2828,
+    "min_sends": 7539,
+    "outcome": {
+      "A": {
+        "sent": 12302549,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1299,
+        "max_ratio_60": 435960,
+        "zero_sends": 190127
+      },
+      "H": {
+        "sent": 9136995,
+        "mass": 3445084787814180,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2822,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9193912,
+        "mass": 3424201665990168,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2775,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9199967,
+        "mass": 3380428928111340,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2770,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9180245,
+        "mass": 3411408527420388,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2724,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9154745,
+        "mass": 3431263894820196,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2724,
+        "max_ratio_60": 102600,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9154987,
+        "mass": 3433343009026848,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2774,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 51,
+      "F_cost_below_L": 50,
+      "F_risk_above_L": 49,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 20,
+    "seed": 12104000199,
+    "n": 8192,
+    "masks": "37fdd0c64e36b2a843018cf85414cbc317233f4a320d6eb83488698aa9d9ba21",
+    "positive": 2863,
+    "min_sends": 7658,
+    "outcome": {
+      "A": {
+        "sent": 12623464,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1286,
+        "max_ratio_60": 435960,
+        "zero_sends": 231301
+      },
+      "H": {
+        "sent": 9278682,
+        "mass": 3533003116225632,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2859,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9352553,
+        "mass": 3490576191346293,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2798,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9341654,
+        "mass": 3478870390920372,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2807,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9326776,
+        "mass": 3497681398272138,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2751,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9298420,
+        "mass": 3518506919840094,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2751,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9302902,
+        "mass": 3520159179759618,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2797,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 63,
+      "F_risk_above_L": 62,
+      "F_risk_below_L": 50
+    }
+  },
+  {
+    "batch": 21,
+    "seed": 12104200202,
+    "n": 8192,
+    "masks": "05aa22e4589c6e651d6a4ddade2d732f75935734b2c070d695fba05aeffa77e9",
+    "positive": 2831,
+    "min_sends": 7450,
+    "outcome": {
+      "A": {
+        "sent": 12243210,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1299,
+        "max_ratio_60": 363300,
+        "zero_sends": 236145
+      },
+      "H": {
+        "sent": 9030427,
+        "mass": 3594513509001030,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2824,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9075234,
+        "mass": 3569003792655609,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2787,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9077656,
+        "mass": 3555414795959040,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2785,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9063470,
+        "mass": 3570468427312914,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2748,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9043988,
+        "mass": 3584645296285098,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2748,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9045478,
+        "mass": 3578014058892144,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2783,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 37,
+      "F_cost_below_L": 42,
+      "F_risk_above_L": 47,
+      "F_risk_below_L": 38
+    }
+  },
+  {
+    "batch": 22,
+    "seed": 12104400205,
+    "n": 8192,
+    "masks": "ddfe1bc375d017130e9176eff27da7fe24663b3f3176e23bd06fe288fb893f5b",
+    "positive": 2876,
+    "min_sends": 7528,
+    "outcome": {
+      "A": {
+        "sent": 12248054,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1349,
+        "max_ratio_60": 363300,
+        "zero_sends": 204659
+      },
+      "H": {
+        "sent": 9122463,
+        "mass": 3410315585644947,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2871,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9191490,
+        "mass": 3373362144857964,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2814,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9195123,
+        "mass": 3335690286102867,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2811,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9173325,
+        "mass": 3367775188473489,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2760,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9143337,
+        "mass": 3392856809927181,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2760,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9145126,
+        "mass": 3387487843401009,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2814,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 54,
+      "F_cost_below_L": 58,
+      "F_risk_above_L": 60,
+      "F_risk_below_L": 58
+    }
+  },
+  {
+    "batch": 23,
+    "seed": 12104600208,
+    "n": 8192,
+    "masks": "463ca3994e033c6e3a3694b76b5af8fffc1a1889560ee0362c202db33a05d0d3",
+    "positive": 2916,
+    "min_sends": 7621,
+    "outcome": {
+      "A": {
+        "sent": 12491465,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1349,
+        "max_ratio_60": 363300,
+        "zero_sends": 214347
+      },
+      "H": {
+        "sent": 9242352,
+        "mass": 3572148495523188,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2905,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9318645,
+        "mass": 3550828764463911,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2843,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9298058,
+        "mass": 3519781743180528,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2859,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9288024,
+        "mass": 3543614249930826,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2797,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9261096,
+        "mass": 3560437909181814,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2797,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9265188,
+        "mass": 3561082302819366,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2842,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 65,
+      "F_risk_above_L": 66,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 24,
+    "seed": 12104800211,
+    "n": 8192,
+    "masks": "893967e817ee7f091f73ea69bece8f92b39aca667bae611c508e24034dfbf1f2",
+    "positive": 2852,
+    "min_sends": 7581,
+    "outcome": {
+      "A": {
+        "sent": 12432126,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1305,
+        "max_ratio_60": 363300,
+        "zero_sends": 197393
+      },
+      "H": {
+        "sent": 9186646,
+        "mass": 3496045091700714,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2847,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9253251,
+        "mass": 3492065726497887,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2792,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9245985,
+        "mass": 3458474546013354,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2798,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9231107,
+        "mass": 3478806467776752,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2749,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9204893,
+        "mass": 3488970280726140,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2749,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9208617,
+        "mass": 3492122311726272,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2792,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 43,
+      "F_cost_below_L": 57,
+      "F_risk_above_L": 56,
+      "F_risk_below_L": 44
+    }
+  },
+  {
+    "batch": 25,
+    "seed": 12105000214,
+    "n": 8192,
+    "masks": "9e6c9dc5a01cb2f4974c13111b783ca67b651f6de95b3b834a246caeea29327e",
+    "positive": 2801,
+    "min_sends": 7341,
+    "outcome": {
+      "A": {
+        "sent": 12105156,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1267,
+        "max_ratio_60": 363300,
+        "zero_sends": 248255
+      },
+      "H": {
+        "sent": 8894795,
+        "mass": 3606864148616631,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2797,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8946868,
+        "mass": 3578363401245570,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2754,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8946868,
+        "mass": 3539956880122341,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2754,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8931990,
+        "mass": 3570046534298775,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2714,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8910060,
+        "mass": 3591754029445719,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2714,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8911576,
+        "mass": 3588444264418905,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2754,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 40,
+      "F_cost_below_L": 44,
+      "F_risk_above_L": 45,
+      "F_risk_below_L": 44
+    }
+  },
+  {
+    "batch": 26,
+    "seed": 12105200217,
+    "n": 8192,
+    "masks": "574a835c6f9df15620bbc1861d4f8568e67222140f8b4abbd8cfb63acfb476af",
+    "positive": 2840,
+    "min_sends": 7366,
+    "outcome": {
+      "A": {
+        "sent": 12248054,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1269,
+        "max_ratio_60": 435960,
+        "zero_sends": 224035
+      },
+      "H": {
+        "sent": 8935969,
+        "mass": 3640774788749217,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2827,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8988042,
+        "mass": 3630117529851666,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2786,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9001363,
+        "mass": 3549055045153317,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2774,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8978873,
+        "mass": 3598421396094531,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2734,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8953577,
+        "mass": 3623392760549895,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2734,
+        "max_ratio_60": 115380,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8952577,
+        "mass": 3624727476534651,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2783,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 53,
+      "F_cost_below_L": 44,
+      "F_risk_above_L": 50,
+      "F_risk_below_L": 54
+    }
+  },
+  {
+    "batch": 27,
+    "seed": 12105400220,
+    "n": 8192,
+    "masks": "9f4efef36a1ea45ee2071d982b5a421c3bec1f17f43a1142ab27338487d6dfee",
+    "positive": 2793,
+    "min_sends": 7412,
+    "outcome": {
+      "A": {
+        "sent": 12149963,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1247,
+        "max_ratio_60": 363300,
+        "zero_sends": 243411
+      },
+      "H": {
+        "sent": 8984409,
+        "mass": 3366934583307981,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2786,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9051014,
+        "mass": 3334047775798845,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2731,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9046170,
+        "mass": 3326854614876681,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2736,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9029908,
+        "mass": 3340361223263385,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2683,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9003082,
+        "mass": 3356028753463089,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2683,
+        "max_ratio_60": 115380,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9005861,
+        "mass": 3358694312654925,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2729,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 48,
+      "F_cost_below_L": 58,
+      "F_risk_above_L": 59,
+      "F_risk_below_L": 49
+    }
+  },
+  {
+    "batch": 28,
+    "seed": 12105600223,
+    "n": 8192,
+    "masks": "a0520931382ea83cef1be271af45aa8520970a3707a7da5637c73ff19068fbeb",
+    "positive": 2902,
+    "min_sends": 7712,
+    "outcome": {
+      "A": {
+        "sent": 12680381,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1291,
+        "max_ratio_60": 435960,
+        "zero_sends": 233723
+      },
+      "H": {
+        "sent": 9350131,
+        "mass": 3698867744282634,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2893,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9414314,
+        "mass": 3682587605535384,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2840,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9414314,
+        "mass": 3627297561813534,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2840,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9395976,
+        "mass": 3663543340725234,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2790,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9368946,
+        "mass": 3684370445712834,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2790,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9372448,
+        "mass": 3685106431827534,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2837,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 60,
+      "F_risk_above_L": 56,
+      "F_risk_below_L": 56
+    }
+  },
+  {
+    "batch": 29,
+    "seed": 12105800226,
+    "n": 8192,
+    "masks": "5914620b1348a182e42b00d765fdc225aa7f851ae6330f564d6beee3f4682c13",
+    "positive": 2857,
+    "min_sends": 7528,
+    "outcome": {
+      "A": {
+        "sent": 12278329,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1322,
+        "max_ratio_60": 363300,
+        "zero_sends": 211925
+      },
+      "H": {
+        "sent": 9122463,
+        "mass": 3423392193609003,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2852,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9190279,
+        "mass": 3396838102688121,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2796,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9181802,
+        "mass": 3368257210069143,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2803,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9167270,
+        "mass": 3392176031828811,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2751,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9140852,
+        "mass": 3410580936462219,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2751,
+        "max_ratio_60": 104730,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9145126,
+        "mass": 3416588306232831,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2794,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 44,
+      "F_cost_below_L": 60,
+      "F_risk_above_L": 62,
+      "F_risk_below_L": 45
+    }
+  },
+  {
+    "batch": 30,
+    "seed": 12106000229,
+    "n": 8192,
+    "masks": "b291bb95eeebcbf85b26f2f6d6b77ce10a2f305478317d93be16d93d80706e06",
+    "positive": 2834,
+    "min_sends": 7541,
+    "outcome": {
+      "A": {
+        "sent": 12256531,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1342,
+        "max_ratio_60": 363300,
+        "zero_sends": 202237
+      },
+      "H": {
+        "sent": 9138206,
+        "mass": 3491357319308502,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2829,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9187857,
+        "mass": 3477913764157581,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2788,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9196334,
+        "mass": 3452808398038272,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2781,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9177304,
+        "mass": 3470995337292426,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2741,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9154252,
+        "mass": 3483000667729650,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2741,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9153257,
+        "mass": 3489437145490896,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2788,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 42,
+      "F_risk_above_L": 42,
+      "F_risk_below_L": 48
+    }
+  },
+  {
+    "batch": 31,
+    "seed": 12106200232,
+    "n": 8192,
+    "masks": "34938f9be03e514aa678b22b76dee30f85684d345efc6c5b7ef816623d82ccf7",
+    "positive": 2854,
+    "min_sends": 7509,
+    "outcome": {
+      "A": {
+        "sent": 12416383,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1321,
+        "max_ratio_60": 363300,
+        "zero_sends": 243411
+      },
+      "H": {
+        "sent": 9098243,
+        "mass": 3610472241538827,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2850,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9166059,
+        "mass": 3589191850623498,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2794,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9156371,
+        "mass": 3560357257618287,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2802,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9142531,
+        "mass": 3582914279597073,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2751,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9116419,
+        "mass": 3599162326522269,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2751,
+        "max_ratio_60": 104730,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9120906,
+        "mass": 3596184793910133,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2792,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 43,
+      "F_cost_below_L": 58,
+      "F_risk_above_L": 61,
+      "F_risk_below_L": 45
+    }
+  },
+  {
+    "batch": 32,
+    "seed": 12106400235,
+    "n": 8192,
+    "masks": "7ebea866ecc5073ba2f82febb77e8af077a2fef13d26ef67e593e3decdc190ec",
+    "positive": 2877,
+    "min_sends": 7636,
+    "outcome": {
+      "A": {
+        "sent": 12415172,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1356,
+        "max_ratio_60": 435960,
+        "zero_sends": 237356
+      },
+      "H": {
+        "sent": 9250829,
+        "mass": 3305479168122138,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2874,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9313801,
+        "mass": 3275940808060536,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2822,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9305324,
+        "mass": 3254073025883358,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2829,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9292176,
+        "mass": 3275008432859346,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2782,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9267798,
+        "mass": 3292973837465154,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2782,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9271070,
+        "mass": 3289149581962326,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2822,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 40,
+      "F_cost_below_L": 53,
+      "F_risk_above_L": 54,
+      "F_risk_below_L": 42
+    }
+  },
+  {
+    "batch": 33,
+    "seed": 12106600238,
+    "n": 8192,
+    "masks": "c42a9fd4ae24700d3b7d777fd3a47f96f18fe3e31106c4ac13363b360330268a",
+    "positive": 2813,
+    "min_sends": 7553,
+    "outcome": {
+      "A": {
+        "sent": 12360677,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1249,
+        "max_ratio_60": 363300,
+        "zero_sends": 191338
+      },
+      "H": {
+        "sent": 9155160,
+        "mass": 3523032369084039,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2806,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9212077,
+        "mass": 3509214788786700,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2759,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9209655,
+        "mass": 3455302768823619,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2761,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9194777,
+        "mass": 3490057517458905,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2717,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9171419,
+        "mass": 3509499337492221,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2717,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9173498,
+        "mass": 3510337394264565,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2758,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 41,
+      "F_cost_below_L": 49,
+      "F_risk_above_L": 50,
+      "F_risk_below_L": 41
+    }
+  },
+  {
+    "batch": 34,
+    "seed": 12106800241,
+    "n": 8192,
+    "masks": "9963715e40d51539d76a2e8f8ba3482257f417b0275716d8c821d4e3d4402670",
+    "positive": 2958,
+    "min_sends": 7816,
+    "outcome": {
+      "A": {
+        "sent": 12828123,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1338,
+        "max_ratio_60": 435960,
+        "zero_sends": 193760
+      },
+      "H": {
+        "sent": 9470020,
+        "mass": 3691103789847852,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2954,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9517249,
+        "mass": 3685552418932965,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2915,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9541469,
+        "mass": 3617633731009662,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2895,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9514135,
+        "mass": 3658030515798660,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2859,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9488125,
+        "mass": 3677530365238068,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2859,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9485417,
+        "mass": 3684257557464090,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2915,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 56,
+      "F_cost_below_L": 40,
+      "F_risk_above_L": 43,
+      "F_risk_below_L": 58
+    }
+  },
+  {
+    "batch": 35,
+    "seed": 12107000244,
+    "n": 8192,
+    "masks": "3afbce7f0e772a118b377f823c773e00db9c16ee987672e9de67d68dcd396551",
+    "positive": 2864,
+    "min_sends": 7673,
+    "outcome": {
+      "A": {
+        "sent": 12479355,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1340,
+        "max_ratio_60": 435960,
+        "zero_sends": 216769
+      },
+      "H": {
+        "sent": 9301691,
+        "mass": 3456786174998856,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2856,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9354975,
+        "mass": 3440451052380594,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2812,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9362241,
+        "mass": 3408866676955446,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2806,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9342865,
+        "mass": 3431582069375034,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2767,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9318589,
+        "mass": 3446442293500062,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2767,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9319510,
+        "mass": 3448853741927724,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2812,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 45,
+      "F_cost_below_L": 45,
+      "F_risk_above_L": 45,
+      "F_risk_below_L": 49
+    }
+  },
+  {
+    "batch": 36,
+    "seed": 12107200247,
+    "n": 8192,
+    "masks": "9c58691590f925c61fe16c614fef1acf28932c1d1874f499fea6781beea200ae",
+    "positive": 2821,
+    "min_sends": 7534,
+    "outcome": {
+      "A": {
+        "sent": 12400640,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1287,
+        "max_ratio_60": 363300,
+        "zero_sends": 240989
+      },
+      "H": {
+        "sent": 9138206,
+        "mass": 3743855988475323,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2809,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9185435,
+        "mass": 3722566253029869,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2770,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9195123,
+        "mass": 3662095336881093,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2763,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9176093,
+        "mass": 3702732927664809,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2728,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9153755,
+        "mass": 3726978894154245,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2728,
+        "max_ratio_60": 115380,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9156025,
+        "mass": 3727332517976259,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2768,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 42,
+      "F_cost_below_L": 44,
+      "F_risk_above_L": 46,
+      "F_risk_below_L": 48
+    }
+  },
+  {
+    "batch": 37,
+    "seed": 12107400250,
+    "n": 8192,
+    "masks": "d92d39cda8d526eec8dba1424639700986b471518194082aafe2df641e0e32f2",
+    "positive": 2815,
+    "min_sends": 7430,
+    "outcome": {
+      "A": {
+        "sent": 12206880,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1259,
+        "max_ratio_60": 435960,
+        "zero_sends": 190127
+      },
+      "H": {
+        "sent": 9004996,
+        "mass": 3652519691935233,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2809,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9063124,
+        "mass": 3628693308047472,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2761,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9065546,
+        "mass": 3591738776081673,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2759,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9047554,
+        "mass": 3619663189744347,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2716,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9022462,
+        "mass": 3639035231498511,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2716,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9023507,
+        "mass": 3641066369940147,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2761,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 45,
+      "F_cost_below_L": 48,
+      "F_risk_above_L": 49,
+      "F_risk_below_L": 49
+    }
+  },
+  {
+    "batch": 38,
+    "seed": 12107600253,
+    "n": 8192,
+    "masks": "c6e608ea3f2ed6cf36ad0a5a68f2c55b62cac97af138ee2a437813b1a6df89e0",
+    "positive": 2821,
+    "min_sends": 7367,
+    "outcome": {
+      "A": {
+        "sent": 12027652,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1309,
+        "max_ratio_60": 435960,
+        "zero_sends": 216769
+      },
+      "H": {
+        "sent": 8925070,
+        "mass": 3473892565279458,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2818,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8975932,
+        "mass": 3451719009437517,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2776,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8986831,
+        "mass": 3401913767820078,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2767,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8966071,
+        "mass": 3436709207556312,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2730,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8941897,
+        "mass": 3458632343323716,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2730,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8942197,
+        "mass": 3463486364730132,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2775,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 45,
+      "F_cost_below_L": 43,
+      "F_risk_above_L": 46,
+      "F_risk_below_L": 48
+    }
+  },
+  {
+    "batch": 39,
+    "seed": 12107800256,
+    "n": 8192,
+    "masks": "60bc11ee9192921d227494d24722611aa2bab358548e346f877f5c10bea8f452",
+    "positive": 2829,
+    "min_sends": 7489,
+    "outcome": {
+      "A": {
+        "sent": 12366732,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1294,
+        "max_ratio_60": 363300,
+        "zero_sends": 267631
+      },
+      "H": {
+        "sent": 9074023,
+        "mass": 3359900954827137,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2825,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9132151,
+        "mass": 3339112698672954,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2777,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9144261,
+        "mass": 3298756448224587,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2767,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9120733,
+        "mass": 3327756664524849,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2719,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9093193,
+        "mass": 3346708789442961,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2719,
+        "max_ratio_60": 98340,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9091669,
+        "mass": 3346879548918579,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2774,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 56,
+      "F_cost_below_L": 51,
+      "F_risk_above_L": 55,
+      "F_risk_below_L": 58
+    }
+  },
+  {
+    "batch": 40,
+    "seed": 12108000259,
+    "n": 8192,
+    "masks": "4bd6a95935768f2176c7b5cde2971270f7b8d3d0684086d74a09d704a1e97adf",
+    "positive": 2868,
+    "min_sends": 7599,
+    "outcome": {
+      "A": {
+        "sent": 12482988,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1322,
+        "max_ratio_60": 435960,
+        "zero_sends": 222824
+      },
+      "H": {
+        "sent": 9209655,
+        "mass": 3499870523311218,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2862,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9284737,
+        "mass": 3468201135613410,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2800,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9266572,
+        "mass": 3439141622063238,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2815,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9255500,
+        "mass": 3464795454862710,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2757,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9228470,
+        "mass": 3485475553023102,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2757,
+        "max_ratio_60": 98340,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9233875,
+        "mass": 3481077911240790,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2798,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 42,
+      "F_cost_below_L": 64,
+      "F_risk_above_L": 64,
+      "F_risk_below_L": 40
+    }
+  },
+  {
+    "batch": 41,
+    "seed": 12108200262,
+    "n": 8192,
+    "masks": "bac871e67c1563227ba087e5d3e9c18da7f221922c0591214133811488f350cb",
+    "positive": 2809,
+    "min_sends": 7347,
+    "outcome": {
+      "A": {
+        "sent": 12070037,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1300,
+        "max_ratio_60": 363300,
+        "zero_sends": 204659
+      },
+      "H": {
+        "sent": 8899639,
+        "mass": 3262900281820893,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2807,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8946868,
+        "mass": 3246587788047933,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2769,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8972299,
+        "mass": 3213259941357753,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2747,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8944273,
+        "mass": 3236965137687273,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2713,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8917957,
+        "mass": 3252256378737153,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2713,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8915382,
+        "mass": 3256624016834613,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2767,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 55,
+      "F_cost_below_L": 40,
+      "F_risk_above_L": 40,
+      "F_risk_below_L": 55
+    }
+  },
+  {
+    "batch": 42,
+    "seed": 12108400265,
+    "n": 8192,
+    "masks": "e38b9015881f516188bf26f7c99f2a6cd034314fa98a01a33c451682ba90c226",
+    "positive": 2778,
+    "min_sends": 7379,
+    "outcome": {
+      "A": {
+        "sent": 12166917,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1225,
+        "max_ratio_60": 363300,
+        "zero_sends": 222824
+      },
+      "H": {
+        "sent": 8945657,
+        "mass": 3461149790920689,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2770,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9007418,
+        "mass": 3448660327672203,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2719,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9004996,
+        "mass": 3408228784574019,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2721,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8988734,
+        "mass": 3434900941558263,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2670,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8963336,
+        "mass": 3450377141760387,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2670,
+        "max_ratio_60": 98340,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8964687,
+        "mass": 3455371817894613,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2716,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 48,
+      "F_cost_below_L": 54,
+      "F_risk_above_L": 54,
+      "F_risk_below_L": 48
+    }
+  },
+  {
+    "batch": 43,
+    "seed": 12108600268,
+    "n": 8192,
+    "masks": "f82be45c4a81f5057211d6bd2c11daac03c38d82d95b3af0b47c61aa91a26b1a",
+    "positive": 2756,
+    "min_sends": 7154,
+    "outcome": {
+      "A": {
+        "sent": 11821782,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1281,
+        "max_ratio_60": 363300,
+        "zero_sends": 239778
+      },
+      "H": {
+        "sent": 8670760,
+        "mass": 3436369402278897,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2750,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8732521,
+        "mass": 3396617893097856,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2699,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8736154,
+        "mass": 3307343146792797,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2696,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8716432,
+        "mass": 3369714861590271,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2650,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8689504,
+        "mass": 3409014070551195,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2650,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8691693,
+        "mass": 3416822711077731,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2697,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 48,
+      "F_cost_below_L": 54,
+      "F_risk_above_L": 56,
+      "F_risk_below_L": 50
+    }
+  },
+  {
+    "batch": 44,
+    "seed": 12108800271,
+    "n": 8192,
+    "masks": "4010b7448564c0a4dfc7b693b16e4069d373b8b88d5bb1ce35c8455661e8a35e",
+    "positive": 2889,
+    "min_sends": 7806,
+    "outcome": {
+      "A": {
+        "sent": 12684014,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1346,
+        "max_ratio_60": 435960,
+        "zero_sends": 243411
+      },
+      "H": {
+        "sent": 9459121,
+        "mass": 3545789807959581,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2884,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9513616,
+        "mass": 3497427794937867,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2841,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9519671,
+        "mass": 3451023668852151,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2834,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9500641,
+        "mass": 3491358030335907,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2793,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9476161,
+        "mass": 3523450754715183,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2793,
+        "max_ratio_60": 106860,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9476421,
+        "mass": 3520764506898537,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2839,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 50,
+      "F_cost_below_L": 45,
+      "F_risk_above_L": 51,
+      "F_risk_below_L": 47
+    }
+  },
+  {
+    "batch": 45,
+    "seed": 12109000274,
+    "n": 8192,
+    "masks": "b536a52bef216a4e07e4f72602baec106c19d1c6d01ba9806ab8109ba29d659a",
+    "positive": 2871,
+    "min_sends": 7699,
+    "outcome": {
+      "A": {
+        "sent": 12520529,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1346,
+        "max_ratio_60": 435960,
+        "zero_sends": 216769
+      },
+      "H": {
+        "sent": 9333177,
+        "mass": 3429100774827903,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2863,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9388883,
+        "mass": 3395235923548686,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2817,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9408259,
+        "mass": 3370234950965043,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2801,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9381271,
+        "mass": 3394196892806901,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2759,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9352915,
+        "mass": 3414776060241249,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2759,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9350650,
+        "mass": 3413215313809641,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2817,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 58,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 51,
+      "F_risk_below_L": 54
+    }
+  },
+  {
+    "batch": 46,
+    "seed": 12109200277,
+    "n": 8192,
+    "masks": "0219e8121c453fdf876981a1ca946b251835d16b66a571dcbc69867d690abc4d",
+    "positive": 2815,
+    "min_sends": 7585,
+    "outcome": {
+      "A": {
+        "sent": 12321925,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1296,
+        "max_ratio_60": 435960,
+        "zero_sends": 226457
+      },
+      "H": {
+        "sent": 9195123,
+        "mass": 3373491428287344,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2807,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9238719,
+        "mass": 3347208636945642,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2771,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9254462,
+        "mass": 3299117034297294,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2758,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9233010,
+        "mass": 3334107319051122,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2726,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9210672,
+        "mass": 3357328007733750,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2726,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9209655,
+        "mass": 3357800222953872,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2771,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 45,
+      "F_cost_below_L": 37,
+      "F_risk_above_L": 35,
+      "F_risk_below_L": 47
+    }
+  },
+  {
+    "batch": 47,
+    "seed": 12109400280,
+    "n": 8192,
+    "masks": "9b598b9281da048854318db14522096452b1027a576c2d574236e27cbc4cbb89",
+    "positive": 2841,
+    "min_sends": 7550,
+    "outcome": {
+      "A": {
+        "sent": 12324347,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1288,
+        "max_ratio_60": 435960,
+        "zero_sends": 181650
+      },
+      "H": {
+        "sent": 9149105,
+        "mass": 3476366057122980,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2836,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9206022,
+        "mass": 3454627065522402,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2790,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9195123,
+        "mass": 3406749648685110,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2798,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9185089,
+        "mass": 3440319313049442,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2756,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9163873,
+        "mass": 3461572306665054,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2756,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9167270,
+        "mass": 3463200993701172,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2789,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 34,
+      "F_cost_below_L": 47,
+      "F_risk_above_L": 51,
+      "F_risk_below_L": 35
+    }
+  },
+  {
+    "batch": 48,
+    "seed": 12109600283,
+    "n": 8192,
+    "masks": "9c000d9be63418f1ce959b100b6f7bae585db153f578ec8bbcd4539af1bc9da8",
+    "positive": 2802,
+    "min_sends": 7251,
+    "outcome": {
+      "A": {
+        "sent": 12096679,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1263,
+        "max_ratio_60": 435960,
+        "zero_sends": 187705
+      },
+      "H": {
+        "sent": 8788227,
+        "mass": 3639212022646242,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2796,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8863309,
+        "mass": 3593830839978162,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2736,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8851199,
+        "mass": 3541377218536542,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2744,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8836667,
+        "mass": 3584316768694062,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2689,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8808107,
+        "mass": 3616682756573382,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2689,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8812620,
+        "mass": 3612237863104692,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2734,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 62,
+      "F_risk_above_L": 63,
+      "F_risk_below_L": 46
+    }
+  },
+  {
+    "batch": 49,
+    "seed": 12109800286,
+    "n": 8192,
+    "masks": "0a8f8cabc301d71c2aab21d15d7cba66b2de1b7afa6d258217e2a4e709f3b513",
+    "positive": 2830,
+    "min_sends": 7473,
+    "outcome": {
+      "A": {
+        "sent": 12171761,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1329,
+        "max_ratio_60": 363300,
+        "zero_sends": 211925
+      },
+      "H": {
+        "sent": 9053436,
+        "mass": 3441154664678451,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2827,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9105509,
+        "mass": 3421941384813273,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2784,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9117619,
+        "mass": 3350620896058191,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2774,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9095821,
+        "mass": 3396864969594003,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2734,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9070831,
+        "mass": 3422977969007955,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2734,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9070563,
+        "mass": 3421967924215623,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2781,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 47,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 51,
+      "F_risk_below_L": 52
+    }
+  },
+  {
+    "batch": 50,
+    "seed": 12110000289,
+    "n": 8192,
+    "masks": "4abc2fb58c9f6632beae85d9f9dbef0d88e4a5be1c7b2aff2c74ddfdce7830e4",
+    "positive": 2829,
+    "min_sends": 7617,
+    "outcome": {
+      "A": {
+        "sent": 12515685,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1277,
+        "max_ratio_60": 435960,
+        "zero_sends": 249466
+      },
+      "H": {
+        "sent": 9227820,
+        "mass": 3602922359347521,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2826,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9294425,
+        "mass": 3591546798189273,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2772,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9273838,
+        "mass": 3522932722447971,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2788,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9266572,
+        "mass": 3565390926059643,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2736,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9243724,
+        "mass": 3587519285570415,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2736,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9248407,
+        "mass": 3585216416071323,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2771,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 37,
+      "F_cost_below_L": 55,
+      "F_risk_above_L": 60,
+      "F_risk_below_L": 39
+    }
+  },
+  {
+    "batch": 51,
+    "seed": 12110200292,
+    "n": 8192,
+    "masks": "96b88aff3d0b7ee4eb741b83e5b62651b84e559b9f00ed226a6d4c9c8d276c78",
+    "positive": 2832,
+    "min_sends": 7643,
+    "outcome": {
+      "A": {
+        "sent": 12480566,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1284,
+        "max_ratio_60": 435960,
+        "zero_sends": 188916
+      },
+      "H": {
+        "sent": 9259306,
+        "mass": 3329416020749889,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2829,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9334388,
+        "mass": 3294741074120832,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2767,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9317434,
+        "mass": 3265200042507249,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2781,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9305670,
+        "mass": 3291987759609027,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2725,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9278334,
+        "mass": 3314055289299015,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2725,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9284910,
+        "mass": 3307076315725767,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2763,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 38,
+      "F_cost_below_L": 66,
+      "F_risk_above_L": 69,
+      "F_risk_below_L": 36
+    }
+  },
+  {
+    "batch": 52,
+    "seed": 12110400295,
+    "n": 8192,
+    "masks": "2eaae33d26a64af356b78ef5de616e29ac77967583984de155baa943ce6550cf",
+    "positive": 2828,
+    "min_sends": 7500,
+    "outcome": {
+      "A": {
+        "sent": 12202036,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1332,
+        "max_ratio_60": 435960,
+        "zero_sends": 213136
+      },
+      "H": {
+        "sent": 9090977,
+        "mass": 3504792062679684,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2821,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9153949,
+        "mass": 3492278488005825,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2770,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9146683,
+        "mass": 3448525513316394,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2775,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9132843,
+        "mass": 3477102520188600,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2723,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9108159,
+        "mass": 3493428146397216,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2723,
+        "max_ratio_60": 106860,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9109488,
+        "mass": 3496041010390590,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2767,
+        "max_ratio_60": 103800,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 46,
+      "F_cost_below_L": 54,
+      "F_risk_above_L": 56,
+      "F_risk_below_L": 53
+    }
+  },
+  {
+    "batch": 53,
+    "seed": 12110600298,
+    "n": 8192,
+    "masks": "b1d80eb225f15e7aac22e5596a86124f0e03185392ca2ebcd07dd003c299e782",
+    "positive": 2883,
+    "min_sends": 7569,
+    "outcome": {
+      "A": {
+        "sent": 12579868,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1280,
+        "max_ratio_60": 363300,
+        "zero_sends": 261576
+      },
+      "H": {
+        "sent": 9178169,
+        "mass": 3638980630060734,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2873,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9245985,
+        "mass": 3616011618943437,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2817,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9236297,
+        "mass": 3577910473130154,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2825,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9222457,
+        "mass": 3606245131056972,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2771,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9196345,
+        "mass": 3625545829891560,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2771,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9198929,
+        "mass": 3626210784336552,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2815,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 44,
+      "F_cost_below_L": 58,
+      "F_risk_above_L": 60,
+      "F_risk_below_L": 45
+    }
+  },
+  {
+    "batch": 54,
+    "seed": 12110800301,
+    "n": 8192,
+    "masks": "5c948c508fe016c30bf2e27b2d01efe6112fee627c5b21b82bac079d77b8c257",
+    "positive": 2847,
+    "min_sends": 7508,
+    "outcome": {
+      "A": {
+        "sent": 12325558,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1301,
+        "max_ratio_60": 363300,
+        "zero_sends": 216769
+      },
+      "H": {
+        "sent": 9097032,
+        "mass": 3514792595869128,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2843,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9160004,
+        "mass": 3499955757229575,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2791,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9151527,
+        "mass": 3432803866642038,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2798,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9138379,
+        "mass": 3475415472303360,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2749,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9114001,
+        "mass": 3498632042266992,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2749,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9116235,
+        "mass": 3504744798965850,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2791,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 42,
+      "F_cost_below_L": 52,
+      "F_risk_above_L": 53,
+      "F_risk_below_L": 45
+    }
+  },
+  {
+    "batch": 55,
+    "seed": 12111000304,
+    "n": 8192,
+    "masks": "422c3ba994dd9780d440b7b0aa4c9ffe50e5a381957ce723a48552c7a0085a83",
+    "positive": 2833,
+    "min_sends": 7498,
+    "outcome": {
+      "A": {
+        "sent": 12295283,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1319,
+        "max_ratio_60": 435960,
+        "zero_sends": 208292
+      },
+      "H": {
+        "sent": 9092188,
+        "mass": 3513210873847521,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2823,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9147894,
+        "mass": 3481724525183667,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2778,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9150316,
+        "mass": 3423606161708901,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2775,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9133016,
+        "mass": 3465812754741297,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2735,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9108944,
+        "mass": 3493758466584273,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2735,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9111391,
+        "mass": 3480842524112097,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2776,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 44,
+      "F_cost_below_L": 47,
+      "F_risk_above_L": 55,
+      "F_risk_below_L": 41
+    }
+  },
+  {
+    "batch": 56,
+    "seed": 12111200307,
+    "n": 8192,
+    "masks": "bf50cd92d857e2b1b64487bb7ddfa4d31f59d45bd45901b7effe12f353484826",
+    "positive": 2908,
+    "min_sends": 7731,
+    "outcome": {
+      "A": {
+        "sent": 12614987,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1344,
+        "max_ratio_60": 363300,
+        "zero_sends": 192549
+      },
+      "H": {
+        "sent": 9373140,
+        "mass": 3535696649164512,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2899,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9437323,
+        "mass": 3496315513877697,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2846,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9436112,
+        "mass": 3477950495702172,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2847,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9418466,
+        "mass": 3499696544741562,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2795,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9391742,
+        "mass": 3520922039834862,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2795,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9392862,
+        "mass": 3522087830073102,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2846,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 51,
+      "F_cost_below_L": 56,
+      "F_risk_above_L": 54,
+      "F_risk_below_L": 57
+    }
+  },
+  {
+    "batch": 57,
+    "seed": 12111400310,
+    "n": 8192,
+    "masks": "4cc962dff4f96b1afc659d983201aa9a0b295285ddc0231048aead096ce464a4",
+    "positive": 2815,
+    "min_sends": 7365,
+    "outcome": {
+      "A": {
+        "sent": 12195981,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1259,
+        "max_ratio_60": 363300,
+        "zero_sends": 237356
+      },
+      "H": {
+        "sent": 8923859,
+        "mass": 3433360690470396,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2811,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 8981987,
+        "mass": 3403854895276584,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2763,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 8985620,
+        "mass": 3355623065658276,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2760,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8966936,
+        "mass": 3391614338352684,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2715,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8941538,
+        "mass": 3416227794514572,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2715,
+        "max_ratio_60": 102600,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8942197,
+        "mass": 3413821648387764,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2763,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 48,
+      "F_cost_below_L": 49,
+      "F_risk_above_L": 50,
+      "F_risk_below_L": 48
+    }
+  },
+  {
+    "batch": 58,
+    "seed": 12111600313,
+    "n": 8192,
+    "masks": "48048a64841eb43a0e7a7ef49e47820655e66d0c9c21fff7632a5baf06b245c8",
+    "positive": 2899,
+    "min_sends": 7618,
+    "outcome": {
+      "A": {
+        "sent": 12579868,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1300,
+        "max_ratio_60": 435960,
+        "zero_sends": 240989
+      },
+      "H": {
+        "sent": 9232664,
+        "mass": 3550316259006741,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2893,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9287159,
+        "mass": 3544297495023453,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2848,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9301691,
+        "mass": 3475213739229351,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2836,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9277817,
+        "mass": 3516409817964063,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2793,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9251195,
+        "mass": 3536400898810035,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2793,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9249791,
+        "mass": 3541024310810373,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2847,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 55,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 48,
+      "F_risk_below_L": 54
+    }
+  },
+  {
+    "batch": 59,
+    "seed": 12111800316,
+    "n": 8192,
+    "masks": "d5738f88ad6ff9f03a362bf6189a1b5c1a5e71b51e200c1143a98a526152e01f",
+    "positive": 2797,
+    "min_sends": 7394,
+    "outcome": {
+      "A": {
+        "sent": 12159651,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1285,
+        "max_ratio_60": 363300,
+        "zero_sends": 219191
+      },
+      "H": {
+        "sent": 8960189,
+        "mass": 3267831923083728,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2792,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9013473,
+        "mass": 3232546497317970,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2748,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9017106,
+        "mass": 3222353145211158,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2745,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 8999806,
+        "mass": 3238259468062410,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2704,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 8976448,
+        "mass": 3255695250791742,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2704,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 8976970,
+        "mass": 3255346182176940,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2747,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 43,
+      "F_cost_below_L": 45,
+      "F_risk_above_L": 49,
+      "F_risk_below_L": 41
+    }
+  },
+  {
+    "batch": 60,
+    "seed": 12112000319,
+    "n": 8192,
+    "masks": "17bf5ccd01495be18ee44dab8cd6677f4059056d237d4af50deae910e6890688",
+    "positive": 2888,
+    "min_sends": 7789,
+    "outcome": {
+      "A": {
+        "sent": 12702179,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1327,
+        "max_ratio_60": 435960,
+        "zero_sends": 236145
+      },
+      "H": {
+        "sent": 9442167,
+        "mass": 3559804040450679,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2881,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9490607,
+        "mass": 3535333003331976,
+        "peak": 9196512767820,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9196512767820,
+        "matches": 2840,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9497873,
+        "mass": 3495735135275859,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2835,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9479881,
+        "mass": 3525354213341841,
+        "peak": 9214828046865,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2790,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9457645,
+        "mass": 3545665672099653,
+        "peak": 9219147488397,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2790,
+        "max_ratio_60": 136800,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9456526,
+        "mass": 3547713164257161,
+        "peak": 9214828046865,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2838,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 50,
+      "F_cost_below_L": 46,
+      "F_risk_above_L": 47,
+      "F_risk_below_L": 47
+    }
+  },
+  {
+    "batch": 61,
+    "seed": 12112200322,
+    "n": 8192,
+    "masks": "03686e3ac908405437b5e04434ed067d9d289b8dc9a816f4010660d1905fe02b",
+    "positive": 2845,
+    "min_sends": 7521,
+    "outcome": {
+      "A": {
+        "sent": 12412750,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1272,
+        "max_ratio_60": 435960,
+        "zero_sends": 202237
+      },
+      "H": {
+        "sent": 9117619,
+        "mass": 3489192597591813,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2837,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9179380,
+        "mass": 3478382215616973,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2786,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9190279,
+        "mass": 3402885271419963,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2777,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9166405,
+        "mass": 3449115062953923,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2731,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9137641,
+        "mass": 3472744592046783,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2731,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9137860,
+        "mass": 3480235117436193,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2785,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 55,
+      "F_cost_below_L": 52,
+      "F_risk_above_L": 53,
+      "F_risk_below_L": 56
+    }
+  },
+  {
+    "batch": 62,
+    "seed": 12112400325,
+    "n": 8192,
+    "masks": "1ed1a4672c74ae72bbb6bf301b5ef8424805ee1d84cbb023065e342311af0c75",
+    "positive": 2837,
+    "min_sends": 7500,
+    "outcome": {
+      "A": {
+        "sent": 12352200,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1244,
+        "max_ratio_60": 363300,
+        "zero_sends": 197393
+      },
+      "H": {
+        "sent": 9092188,
+        "mass": 3565109079335475,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2829,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9152738,
+        "mass": 3546697594254360,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2779,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9163637,
+        "mass": 3496015439979405,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2770,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9140109,
+        "mass": 3530237095302555,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2723,
+        "max_ratio_60": 124560,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9111855,
+        "mass": 3550797455830635,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2723,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9111910,
+        "mass": 3552432273842385,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2777,
+        "max_ratio_60": 114180,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 54,
+      "F_cost_below_L": 53,
+      "F_risk_above_L": 53,
+      "F_risk_below_L": 55
+    }
+  },
+  {
+    "batch": 63,
+    "seed": 12112600328,
+    "n": 8192,
+    "masks": "bbb07df9452f764e373c8063f45509afc97d534579f26edd390fcb97650f22c2",
+    "positive": 2871,
+    "min_sends": 7621,
+    "outcome": {
+      "A": {
+        "sent": 12524162,
+        "mass": 0,
+        "peak": 0,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 0,
+        "matches": 1318,
+        "max_ratio_60": 363300,
+        "zero_sends": 221613
+      },
+      "H": {
+        "sent": 9237508,
+        "mass": 3496124140799871,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2864,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "H2": {
+        "sent": 9298058,
+        "mass": 3462259462709397,
+        "peak": 9185523600393,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9185523600393,
+        "matches": 2815,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "H3": {
+        "sent": 9299269,
+        "mass": 3428141504814201,
+        "peak": 9222154158483,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2813,
+        "max_ratio_60": 145320,
+        "zero_sends": 0
+      },
+      "R": {
+        "sent": 9281277,
+        "mass": 3457313103065877,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2764,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "F": {
+        "sent": 9255471,
+        "mass": 3480195911440833,
+        "peak": 9217858915503,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2764,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      },
+      "L": {
+        "sent": 9256019,
+        "mass": 3478653074744727,
+        "peak": 9211688284743,
+        "over": 0,
+        "branch_over": 0,
+        "branch_peak": 9222154158483,
+        "matches": 2812,
+        "max_ratio_60": 108990,
+        "zero_sends": 0
+      }
+    },
+    "paired": {
+      "F_cost_above_L": 51,
+      "F_cost_below_L": 52,
+      "F_risk_above_L": 56,
+      "F_risk_below_L": 47
+    }
+  }
+]
