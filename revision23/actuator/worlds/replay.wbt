@@ -1,0 +1,1680 @@
+#VRML_SIM R2027a utf8
+# Units: m, s. Native nodes only. Independent actuator lanes.
+WorldInfo {
+  title "Paper A | First-event actuator replay"
+  basicTimeStep 5
+  coordinateSystem "ENU"
+  randomSeed 43
+  contactProperties [
+    ContactProperties {
+      material1 "default"
+      material2 "default"
+      bounce 0
+      coulombFriction [ 1 ]
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+  ]
+}
+Viewpoint {
+  orientation 0 1 0 1.160
+  position -10.4 0 24.0
+  fieldOfView 0.96
+  near 0.04
+}
+Background { skyColor [ 0.075 0.10 0.15 ] }
+DirectionalLight {
+  direction 0.42 -0.35 -1
+  ambientIntensity 0.55
+  intensity 1.1
+  castShadows TRUE
+}
+DirectionalLight { direction -0.7 0.5 -0.55 intensity 0.48 }
+DEF FLOOR Solid {
+  translation 0 0 -0.035
+  children [
+    DEF SLAB Shape {
+      appearance PBRAppearance { baseColor 0.64 0.72 0.76 metalness 0 roughness 0.94 }
+      geometry Box { size 22.4 11.2 0.07 }
+    }
+  ]
+  name "platform"
+  boundingObject USE SLAB
+}
+DEF BODY0 Robot {
+  translation -1 -4.200 .061
+  children [
+    DEF R0_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R0_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R0_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R0_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R0_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R0_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R0_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R0_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R0_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R0"
+  boundingObject USE R0_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "observer" ]
+  supervisor TRUE
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY1 Robot {
+  translation -1 -3.600 .061
+  children [
+    DEF R1_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R1_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R1_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R1_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R1_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R1_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R1_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R1_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R1_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R1"
+  boundingObject USE R1_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY2 Robot {
+  translation -1 -3.000 .061
+  children [
+    DEF R2_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R2_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R2_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R2_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R2_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R2_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R2_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R2_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R2_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R2"
+  boundingObject USE R2_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY3 Robot {
+  translation -1 -2.400 .061
+  children [
+    DEF R3_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R3_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R3_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R3_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R3_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R3_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R3_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R3_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R3_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R3"
+  boundingObject USE R3_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY4 Robot {
+  translation -1 -1.800 .061
+  children [
+    DEF R4_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R4_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R4_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R4_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R4_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R4_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R4_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R4_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R4_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R4"
+  boundingObject USE R4_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY5 Robot {
+  translation -1 -1.200 .061
+  children [
+    DEF R5_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R5_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R5_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R5_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R5_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R5_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R5_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R5_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R5_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R5"
+  boundingObject USE R5_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY6 Robot {
+  translation -1 -0.600 .061
+  children [
+    DEF R6_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R6_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R6_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R6_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R6_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R6_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R6_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R6_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R6_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R6"
+  boundingObject USE R6_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY7 Robot {
+  translation -1 0.000 .061
+  children [
+    DEF R7_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R7_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R7_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R7_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R7_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R7_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R7_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R7_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R7_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R7"
+  boundingObject USE R7_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY8 Robot {
+  translation -1 0.600 .061
+  children [
+    DEF R8_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R8_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R8_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R8_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R8_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R8_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R8_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R8_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R8_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R8"
+  boundingObject USE R8_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY9 Robot {
+  translation -1 1.200 .061
+  children [
+    DEF R9_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R9_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R9_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R9_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R9_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R9_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R9_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R9_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R9_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R9"
+  boundingObject USE R9_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY10 Robot {
+  translation -1 1.800 .061
+  children [
+    DEF R10_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R10_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R10_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R10_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R10_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R10_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R10_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R10_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R10_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R10"
+  boundingObject USE R10_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY11 Robot {
+  translation -1 2.400 .061
+  children [
+    DEF R11_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R11_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R11_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R11_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R11_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R11_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R11_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R11_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R11_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R11"
+  boundingObject USE R11_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY12 Robot {
+  translation -1 3.000 .061
+  children [
+    DEF R12_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R12_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R12_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R12_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R12_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R12_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R12_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R12_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R12_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R12"
+  boundingObject USE R12_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY13 Robot {
+  translation -1 3.600 .061
+  children [
+    DEF R13_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R13_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R13_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R13_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R13_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R13_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R13_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R13_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R13_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R13"
+  boundingObject USE R13_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}
+DEF BODY14 Robot {
+  translation -1 4.200 .061
+  children [
+    DEF R14_CHASSIS Shape {
+      appearance PBRAppearance { baseColor 0.075 0.12 0.17 metalness 0.08 roughness 0.54 }
+      geometry Box { size 0.30 0.20 0.09 }
+    }
+    Pose {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.012 0.32 0.94
+            emissiveColor 0.00600 0.16000 0.47000
+            metalness 0
+            roughness 0.92
+          }
+          geometry Box { size 0.22 0.16 0.15 }
+        }
+      ]
+    }
+    Pose { translation 0.08 0 0.197 children [
+      Shape { appearance PBRAppearance { baseColor 0.84 0.94 0.95 roughness 0.9 metalness 0 }
+        geometry Box { size 0.021 0.121 0.005 } castShadows FALSE }
+    ] }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 0.126 0 }
+      device [ RotationalMotor { name "front_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          DEF R14_TIRE Shape {
+            appearance PBRAppearance { baseColor 0.038 0.054 0.078 metalness 0 roughness 0.95 }
+            geometry Cylinder { height 0.036 radius 0.06 subdivision 32 }
+          }
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_left_tire"
+        boundingObject USE R14_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor 0.1 -0.126 0 }
+      device [ RotationalMotor { name "front_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation 0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R14_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "front_right_tire"
+        boundingObject USE R14_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 0.126 0 }
+      device [ RotationalMotor { name "rear_left" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R14_TIRE
+          Pose { translation 0 0 -0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_left_tire"
+        boundingObject USE R14_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters { axis 0 1 0 anchor -0.1 -0.126 0 }
+      device [ RotationalMotor { name "rear_right" maxVelocity 9 maxTorque 0.45 sound "" } ]
+      endPoint Solid {
+        translation -0.1 -0.126 0
+        rotation 1 0 0 1.57079632679
+        children [
+          USE R14_TIRE
+          Pose { translation 0 0 0.018 children [
+            Shape { appearance PBRAppearance { baseColor 0.72 0.80 0.84 metalness 0.18 roughness 0.45 }
+              geometry Cylinder { height 0.003 radius 0.031 subdivision 24 } }
+          ] }
+        ]
+        name "rear_right_tire"
+        boundingObject USE R14_TIRE
+        physics Physics { density -1 mass 0.055 }
+      }
+    }
+  ]
+  name "R14"
+  boundingObject USE R14_CHASSIS
+  physics Physics { density -1 mass 1.25 }
+  controller "pulse"
+  controllerArgs [ "driver" ]
+  synchronization TRUE
+  window "<none>"
+}

@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    "add057f9a5f573d59cb178b6cdfe626b5be42de58c7d3bf1b3fcb73ebfc8765e",
+    "831bdcb0cddb47f23bfa2cd9db857e4fd6e96b3fdece52209711af290348d156",
+    "e4ae434188455471c151f7e42c6242d2e7d110da9300ec7c414877f7eeb8a172",
+    "c8f60d3e00a676f11f40a4b933f064e80d17ef683062019505c4ee8cfbb638c8"
+  ],
+  "period": 20,
+  "phase": 5,
+  "physics_ms": 1,
+  "status": 0,
+  "traces": {
+    "body.gz": "4636baaa7af0476694b7d68ed8be37eac7b13c4a82740f328ddbdb9de1353dbd",
+    "command-00.gz": "133149d568414fb65e3051c50c4419e05e8f212ffa143517f002293bbcb7852c",
+    "command-01.gz": "9ac08a83b4f1f704fb6deb6f904c46da1dc507d62f17cc51a9bcee998ce5cd4e",
+    "command-02.gz": "bf53ca35c7fb48373f0a96317b717777666e829c1feccb8d6b2be3f2a200fdf9",
+    "command-03.gz": "aeb6d961f429f9b9d812fad0edbc8e1e4ad13d9a3017fe0a5c6397fd111992e4",
+    "command-04.gz": "604599d1e3290f52c8dab5b703e147fc82def73b538507a0753e58d845f832a2",
+    "command-05.gz": "bf53ca35c7fb48373f0a96317b717777666e829c1feccb8d6b2be3f2a200fdf9",
+    "command-06.gz": "9d8e1699f43dde8b7c2a1d38c28860fe480dd61d044cd57d4d3298bd9df115f9",
+    "command-07.gz": "0b86bb992f72dd94bb98725aa6293a4fc591f369665b4eba3e52ee19e158ff55",
+    "command-08.gz": "bf53ca35c7fb48373f0a96317b717777666e829c1feccb8d6b2be3f2a200fdf9",
+    "command-09.gz": "c254e0a575dc28dad74e35607ea6916453da77eb70b0a786f658d385242574f1",
+    "command-10.gz": "4b63d86d441776707b2e0fa3458af1d41e383e3ec92c4b73fffe3003630a5913",
+    "command-11.gz": "bf53ca35c7fb48373f0a96317b717777666e829c1feccb8d6b2be3f2a200fdf9",
+    "command-12.gz": "d2d7f3347031993d565dd0f44bb81787e30e7a28a4d550bceeb539a1d2a378c6",
+    "command-13.gz": "5f80b82f0654184371c35fc66fe32438377bebdda7cb657065cc85c2b351e0f5",
+    "command-14.gz": "bf53ca35c7fb48373f0a96317b717777666e829c1feccb8d6b2be3f2a200fdf9",
+    "contacts.json": "c45a38476074d56c309ea7bd057e54564ff1c0a32fa8cffda7cd521b35814350",
+    "scenes.json": "c8f60d3e00a676f11f40a4b933f064e80d17ef683062019505c4ee8cfbb638c8"
+  }
+}

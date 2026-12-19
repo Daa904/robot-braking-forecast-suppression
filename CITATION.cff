@@ -9,10 +9,10 @@ authors:
     given-names: Mingxuan
   - family-names: Zeng
     given-names: Xutong
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-19
 repository-code: "https://github.com/Daa904/robot-braking-forecast-suppression"
-url: "https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.0.0"
+url: "https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.1.0"
 license:
   - MIT
   - CC-BY-4.0

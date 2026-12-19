@@ -1,0 +1,1549 @@
+{
+  "batches": [
+    {
+      "H": {
+        "joint": 55,
+        "max_ns": 2223100,
+        "sends": 7750,
+        "sha": "f1aa2541d557815d7b49d859ebc8d4d0efd9b53e2c9da9f7286437bd40f7701e"
+      },
+      "L": {
+        "joint": 54,
+        "max_ns": 2011000,
+        "sends": 7761,
+        "sha": "a1404b7993489b94379c6a1314c051313681c33ecaa8d6f99524d524f0500e3d"
+      },
+      "R": {
+        "joint": 53,
+        "max_ns": 1846700,
+        "sends": 7776,
+        "sha": "c636bbce70c8dadde3a9105bb89b0bdafbd754d6eb8ba0d55ee9cf8bb17c9451"
+      }
+    },
+    {
+      "H": {
+        "joint": 49,
+        "max_ns": 1399100,
+        "sends": 7364,
+        "sha": "5624c3337def7755974003233e48018d642d2ba0330f4f0bead0e5d970dfb2e4"
+      },
+      "L": {
+        "joint": 45,
+        "max_ns": 1340600,
+        "sends": 7381,
+        "sha": "4534917af949822df9b8ec88a1613d937a499503cba0c92f291070d58fa05162"
+      },
+      "R": {
+        "joint": 39,
+        "max_ns": 1574100,
+        "sends": 7401,
+        "sha": "4455f22b06b2fd3396884be34914835703d0ff95c1e1957602d2184216f907eb"
+      }
+    },
+    {
+      "H": {
+        "joint": 67,
+        "max_ns": 1996800,
+        "sends": 7613,
+        "sha": "a4e9734ff64b3d8229fceb08f297972f79174911b87caae3662c033423f2f8a4"
+      },
+      "L": {
+        "joint": 62,
+        "max_ns": 1986700,
+        "sends": 7624,
+        "sha": "4144205585f573bb53d16afc36706b52c8b353ea265c9b65f3a8b8008bc12953"
+      },
+      "R": {
+        "joint": 55,
+        "max_ns": 1766600,
+        "sends": 7640,
+        "sha": "dff550425ad7b21918098badb0cee423dd0e7ec4230ba787b0c8e1249d11550e"
+      }
+    },
+    {
+      "H": {
+        "joint": 51,
+        "max_ns": 1264600,
+        "sends": 7487,
+        "sha": "a87ad0eba5b9b0e64deb47f9923b34184160853b2e5012beaf123fb906f2eb1d"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1241000,
+        "sends": 7504,
+        "sha": "df56b0e79b42bf12627ad6bd2d0b8eb085b0fdae51761eb39455e68c497f2cb4"
+      },
+      "R": {
+        "joint": 44,
+        "max_ns": 1214600,
+        "sends": 7529,
+        "sha": "b2092bf782e258f9b26bf61c4c19492aaf09fd18bb7a10c418e80d98c1da1c17"
+      }
+    },
+    {
+      "H": {
+        "joint": 47,
+        "max_ns": 1241800,
+        "sends": 7601,
+        "sha": "1613a92d3b0b642eeea9ed968409012cc66bc2511e2cc377f670bda70d5387a6"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1531700,
+        "sends": 7613,
+        "sha": "035c0a41de8bfbf37d238819b9a6836d1b7a22a49ca303e465430fb4b1be43dc"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1245400,
+        "sends": 7626,
+        "sha": "c76cb70e8d4a97567f9a2c89f60d150b3881e5ba4794588e2b9bd0ce1b7fb879"
+      }
+    },
+    {
+      "H": {
+        "joint": 47,
+        "max_ns": 1809600,
+        "sends": 7339,
+        "sha": "7218d27f7f8df242a4cb416fa21f34918e1ac06d78b7041690497e4be7241af7"
+      },
+      "L": {
+        "joint": 41,
+        "max_ns": 1767400,
+        "sends": 7351,
+        "sha": "89b666262c92551d313dbd2f0f607d8ae21553de2ec493628d11710ea96a6fff"
+      },
+      "R": {
+        "joint": 40,
+        "max_ns": 1783100,
+        "sends": 7365,
+        "sha": "99df73de1eff67cda652704a4ffc73a12f8a470a93f6fd2299a0058f19f2197f"
+      }
+    },
+    {
+      "H": {
+        "joint": 70,
+        "max_ns": 1397500,
+        "sends": 7644,
+        "sha": "ce6cf01bd0f294f7c0cf17b0e5755be564367e6b11881fc61c8557ca93ff44da"
+      },
+      "L": {
+        "joint": 66,
+        "max_ns": 1278200,
+        "sends": 7660,
+        "sha": "fb56fbb8aaa9d738eba2cc6e0333b4647ae6380eadb672e0710c0d638f7c819e"
+      },
+      "R": {
+        "joint": 65,
+        "max_ns": 1520000,
+        "sends": 7677,
+        "sha": "7469f096154cf65090f51078edea9e3dff4a35e3eb8bda701b91ad8100efe6a9"
+      }
+    },
+    {
+      "H": {
+        "joint": 57,
+        "max_ns": 1303400,
+        "sends": 7555,
+        "sha": "854a0dd89b6befa6bf6e74f6eb8fc0d156a9dcfbc4fbefb410711f9de17a0c2f"
+      },
+      "L": {
+        "joint": 56,
+        "max_ns": 1298000,
+        "sends": 7569,
+        "sha": "804ca7f9110f118db341695c98c6843c840151b5ff72400b934db5e9bf62cebb"
+      },
+      "R": {
+        "joint": 53,
+        "max_ns": 1247100,
+        "sends": 7590,
+        "sha": "8bce00d68f0141b9beda5cb299f7f95f78be51a222ec2e905babf5defeff1d50"
+      }
+    },
+    {
+      "H": {
+        "joint": 55,
+        "max_ns": 1202900,
+        "sends": 7597,
+        "sha": "dd2d043e7acac0da6359f4107a414823821b808bf5b34cf565f54fa34616548b"
+      },
+      "L": {
+        "joint": 51,
+        "max_ns": 1173500,
+        "sends": 7620,
+        "sha": "4781bac2d3aa07576f213cbaffc919521f83afe311893d5581f606f531eabc5e"
+      },
+      "R": {
+        "joint": 47,
+        "max_ns": 1713100,
+        "sends": 7642,
+        "sha": "c03341f2d36d4243f626a98428099456b0fe89b5087ef8f43a2439b2fef93624"
+      }
+    },
+    {
+      "H": {
+        "joint": 48,
+        "max_ns": 1797000,
+        "sends": 7613,
+        "sha": "f8f4864f4362bb5f1c0d9c92e086cdbe50fdcc3d6e2ffeebec63af24869cb4bc"
+      },
+      "L": {
+        "joint": 43,
+        "max_ns": 1748900,
+        "sends": 7624,
+        "sha": "2bb0780de65fe4714f7923ffab20a4a1bb8352f23ad7fa5f4fbfa216f56ac457"
+      },
+      "R": {
+        "joint": 41,
+        "max_ns": 1736700,
+        "sends": 7638,
+        "sha": "53b1bb5233a56efaa5960bce2e816f3ba6e7197b42dbb80a1e391b28fdf900c5"
+      }
+    },
+    {
+      "H": {
+        "joint": 43,
+        "max_ns": 1206400,
+        "sends": 7478,
+        "sha": "91ed2666cf69c75bfede0aa8f4165c65018b41f3dd075062328f72a1a54ef7ef"
+      },
+      "L": {
+        "joint": 41,
+        "max_ns": 1203300,
+        "sends": 7490,
+        "sha": "c19d14a5fe9b960ae279841336319fe5210c5556c64137bedcc163677e62b757"
+      },
+      "R": {
+        "joint": 38,
+        "max_ns": 1222800,
+        "sends": 7519,
+        "sha": "b4f3549a25e0975a98b89d48ed714ff7091bbe906292c1995ecbe1da9f8dc9c9"
+      }
+    },
+    {
+      "H": {
+        "joint": 53,
+        "max_ns": 1788700,
+        "sends": 7687,
+        "sha": "c503f3955cd1f2101d89dc6523c79c88093e58c354d16f66fa63e8b0ca856ece"
+      },
+      "L": {
+        "joint": 49,
+        "max_ns": 1716500,
+        "sends": 7699,
+        "sha": "b1f020135806ad22ee65a7acbd48afbabd54aa846754d4f7e1cc5cfbacdca477"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1758800,
+        "sends": 7724,
+        "sha": "8aa7fae20b852e41cf18bb7989e86edb6272275fd781560935e0f3f4a0253910"
+      }
+    },
+    {
+      "H": {
+        "joint": 55,
+        "max_ns": 1207400,
+        "sends": 7471,
+        "sha": "859413b474915cf70735cfe0c5291cd1993f907e82703806883453ed880c2aa7"
+      },
+      "L": {
+        "joint": 53,
+        "max_ns": 1767400,
+        "sends": 7479,
+        "sha": "472678b35341bf9d4ec9ef8c3c6174a14028c7660c0107c7c46b301a53ef49cb"
+      },
+      "R": {
+        "joint": 50,
+        "max_ns": 1253700,
+        "sends": 7505,
+        "sha": "ba2c608964ef067bccb1511862274796a995db230fb7d6938ba9510d1d81e384"
+      }
+    },
+    {
+      "H": {
+        "joint": 59,
+        "max_ns": 1867800,
+        "sends": 7835,
+        "sha": "5bab5c5d90554cd27f7b9e1af9245b1df42ef002f450004a5dc7197747062249"
+      },
+      "L": {
+        "joint": 55,
+        "max_ns": 2215900,
+        "sends": 7849,
+        "sha": "736824fc8169f1716eaade4870d3aef0d5b5b9248751fe38cb0fd6cb46aa78e0"
+      },
+      "R": {
+        "joint": 52,
+        "max_ns": 1762200,
+        "sends": 7870,
+        "sha": "099740dfe35f37f26a3a72941c83faf05aed41609679cccc88ff4cd6cbd639ed"
+      }
+    },
+    {
+      "H": {
+        "joint": 58,
+        "max_ns": 2230600,
+        "sends": 7372,
+        "sha": "c0a8882161aa534368679eeedcf2a49e4c8d6f9ddeb583d47303d269e7c1db2a"
+      },
+      "L": {
+        "joint": 52,
+        "max_ns": 1923600,
+        "sends": 7387,
+        "sha": "3188ea2e29047d95d8a94e140d8031f9ba66ca16c4149ccc824e429ce536ed09"
+      },
+      "R": {
+        "joint": 51,
+        "max_ns": 2283700,
+        "sends": 7407,
+        "sha": "d1eaaa15619e13d5d9e67bfa249e7ac099d7de3f16830415624999feaac7ee48"
+      }
+    },
+    {
+      "H": {
+        "joint": 42,
+        "max_ns": 1216600,
+        "sends": 7454,
+        "sha": "739958916af2ad7fe2113222b892dfa3cd766740d554e7ec7f9e917f520ece94"
+      },
+      "L": {
+        "joint": 40,
+        "max_ns": 1364400,
+        "sends": 7477,
+        "sha": "438c406e0471ff6101d73ca0eaa62f0580af05b3d7ea795ec93bb51e84de4383"
+      },
+      "R": {
+        "joint": 38,
+        "max_ns": 1245400,
+        "sends": 7498,
+        "sha": "56bde9231b60a6f6c4c0af654c7f84bd93b0a907a2c4a4a972464b8edd1e2089"
+      }
+    },
+    {
+      "H": {
+        "joint": 50,
+        "max_ns": 1320900,
+        "sends": 7556,
+        "sha": "206f902c6ffee275cdbee68c621f312ae9fcbac46ad251df3cdd994cff329ac6"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1289400,
+        "sends": 7567,
+        "sha": "475f8a1d74e872fbd7826894ba55ffd71a779a61de03103d6ed862f81a518373"
+      },
+      "R": {
+        "joint": 44,
+        "max_ns": 1382800,
+        "sends": 7589,
+        "sha": "2a35eb33e716a057bf2507fd743cb7357938368c14d5bf6c86893ac4c8c89049"
+      }
+    },
+    {
+      "H": {
+        "joint": 50,
+        "max_ns": 1911100,
+        "sends": 7497,
+        "sha": "effceee1af52809005ae484c0a1aba5f76614cdcf5b0e0d9306069a0999e5c0a"
+      },
+      "L": {
+        "joint": 46,
+        "max_ns": 1268300,
+        "sends": 7516,
+        "sha": "d33d9502dfc64b33fabf7f2189f41c117c211e1c71343f37a54050b9f4bd0274"
+      },
+      "R": {
+        "joint": 44,
+        "max_ns": 1245200,
+        "sends": 7530,
+        "sha": "44616196393b601153b5750ad812394351eea7e8bf4191bd7ac34d9ad3ca784c"
+      }
+    },
+    {
+      "H": {
+        "joint": 65,
+        "max_ns": 1789700,
+        "sends": 7661,
+        "sha": "4f167b2d0a2954f112b7014d6e635ce2b7e95ea1489c4a8b416de2544d4cb281"
+      },
+      "L": {
+        "joint": 58,
+        "max_ns": 1783500,
+        "sends": 7673,
+        "sha": "f8e55845301b83ae870609389598823f0730d89788a2474dc4102b5e3ab87017"
+      },
+      "R": {
+        "joint": 55,
+        "max_ns": 1859200,
+        "sends": 7688,
+        "sha": "a906ea82261acb1f762ba328a374ee31ccf3f0bc10bb7aa8ca34cc5f82e0f41c"
+      }
+    },
+    {
+      "H": {
+        "joint": 54,
+        "max_ns": 1816200,
+        "sends": 7545,
+        "sha": "55a5c0695c68b8c9aaf5a7b0e2a643c7dfe1fc6844341a9ae8b14d7f47615c93"
+      },
+      "L": {
+        "joint": 50,
+        "max_ns": 1593800,
+        "sends": 7559,
+        "sha": "43efca5c36a3c8bc35a8812f33baad9222631e4bec49781c66de9a56ec1239f6"
+      },
+      "R": {
+        "joint": 47,
+        "max_ns": 1602100,
+        "sends": 7577,
+        "sha": "40b78cef1b09d776606131affaf8d6faa9b4331a120b1eb50aba16ca759fbef9"
+      }
+    },
+    {
+      "H": {
+        "joint": 53,
+        "max_ns": 1278600,
+        "sends": 7662,
+        "sha": "f6eb561064e7aef49244c33d10a2e8c7057c2f7ec4475c6676ff1302efb531cd"
+      },
+      "L": {
+        "joint": 53,
+        "max_ns": 1589800,
+        "sends": 7683,
+        "sha": "1b2054adf4bacc121e3c54eccf2684e7d145d4a5a349cbcdbdc52afbad6cad03"
+      },
+      "R": {
+        "joint": 51,
+        "max_ns": 1230300,
+        "sends": 7700,
+        "sha": "d0fa1af57896b64ef706caac5394d34118dee52d96ddf01b0a9d02c60d088879"
+      }
+    },
+    {
+      "H": {
+        "joint": 53,
+        "max_ns": 2387000,
+        "sends": 7457,
+        "sha": "3b5ea1d9a1dddd1bdef93dc1678de3083bd157ebef11d4e07e7a596bff8b9d2e"
+      },
+      "L": {
+        "joint": 46,
+        "max_ns": 1781500,
+        "sends": 7471,
+        "sha": "327e1680766596a1ef0468b0a4569a45ac5b7ba883d0566d4dcbeeecc1387cef"
+      },
+      "R": {
+        "joint": 43,
+        "max_ns": 1827600,
+        "sends": 7485,
+        "sha": "4b52e5f543b156e52703b595efcd7fa5392164bff7dbe9a9287987f52229ea6e"
+      }
+    },
+    {
+      "H": {
+        "joint": 52,
+        "max_ns": 1268700,
+        "sends": 7533,
+        "sha": "1316633591747f62b08d3da7404852a9498ace532ef052f45a445c67ca35047c"
+      },
+      "L": {
+        "joint": 51,
+        "max_ns": 1555000,
+        "sends": 7553,
+        "sha": "9c9f10c195ded2290ed4f6a32ae4e486822da6bf93a6fa6e9c9cd7345a35b9b0"
+      },
+      "R": {
+        "joint": 46,
+        "max_ns": 1532400,
+        "sends": 7572,
+        "sha": "cf6c8a8493155ec6a47b6043031da2283acb1dd932cca9cc77588b1f41e191cd"
+      }
+    },
+    {
+      "H": {
+        "joint": 56,
+        "max_ns": 1315900,
+        "sends": 7632,
+        "sha": "2a3ff6505a07d2e36d9a7226db3368695161e557b290275741949f2999d0e318"
+      },
+      "L": {
+        "joint": 55,
+        "max_ns": 2022200,
+        "sends": 7656,
+        "sha": "024164a8747d6d2f324733ac61c0c726e130af6ca04e4835bedb82aa91ff5fe9"
+      },
+      "R": {
+        "joint": 54,
+        "max_ns": 1353400,
+        "sends": 7672,
+        "sha": "3015ac64e18dc26a4d55d0d7e590bdaf938bbe819d4d8055f82ace9224264b6c"
+      }
+    },
+    {
+      "H": {
+        "joint": 48,
+        "max_ns": 1776000,
+        "sends": 7586,
+        "sha": "000fa77dfe1550335edfce5d4ea34994aa69214d9485544e8ddfb6078d50131a"
+      },
+      "L": {
+        "joint": 44,
+        "max_ns": 1238400,
+        "sends": 7606,
+        "sha": "35bd348f4fe677acccad1999eb8b2aab2872de2c71989377308d556b6ba0baba"
+      },
+      "R": {
+        "joint": 42,
+        "max_ns": 1393200,
+        "sends": 7629,
+        "sha": "122562a30c972387a218a78ea661e77b0cf8d85c9bfabbe9ccc323712016630d"
+      }
+    },
+    {
+      "H": {
+        "joint": 49,
+        "max_ns": 1763600,
+        "sends": 7345,
+        "sha": "82d618687e8e80cefc465646e569383becac9f2c530b7d6cb944ecdc3c4a3583"
+      },
+      "L": {
+        "joint": 48,
+        "max_ns": 1781100,
+        "sends": 7352,
+        "sha": "6739c5eb0e461a922162467bf26bc6d7b305bad04470d3fb5a3a5c655096e7ad"
+      },
+      "R": {
+        "joint": 46,
+        "max_ns": 1768600,
+        "sends": 7375,
+        "sha": "4c631a572a56be3ea41413023e07f1d4c0c39f96abd99f3299edf72a4c32d70d"
+      }
+    },
+    {
+      "H": {
+        "joint": 69,
+        "max_ns": 1294100,
+        "sends": 7379,
+        "sha": "e17c90688bba9a4508626c24f9d70567202514f76c650ab655be945c17541ef9"
+      },
+      "L": {
+        "joint": 64,
+        "max_ns": 1378200,
+        "sends": 7396,
+        "sha": "6b9e1c108b344ebe7dda201e24d8353d732cf6d30307a9868bccdeccf4099395"
+      },
+      "R": {
+        "joint": 61,
+        "max_ns": 1286000,
+        "sends": 7423,
+        "sha": "64cf41f1bf3de47dac15f38c3f02197beac1df03d6898377b6121d3d112580e2"
+      }
+    },
+    {
+      "H": {
+        "joint": 54,
+        "max_ns": 1756400,
+        "sends": 7419,
+        "sha": "35fdf010ced0c822caea6e76c3203995557cd9353c5d312f1336f8faab3e1f0b"
+      },
+      "L": {
+        "joint": 49,
+        "max_ns": 1231600,
+        "sends": 7438,
+        "sha": "3944a199d0dc5b165335aca61962d00362ea282adb6631af7f7b863c63a58df6"
+      },
+      "R": {
+        "joint": 46,
+        "max_ns": 1249100,
+        "sends": 7457,
+        "sha": "1bc5b5b3452034b301136be5447179dabe9dc6df42ad2e4d7a045be3fe2a685e"
+      }
+    },
+    {
+      "H": {
+        "joint": 51,
+        "max_ns": 1177600,
+        "sends": 7721,
+        "sha": "a22c98459bcb6eb05576926fb2191ccea3d76a9d5e12f4cab6ecf60c04809af7"
+      },
+      "L": {
+        "joint": 48,
+        "max_ns": 1216400,
+        "sends": 7734,
+        "sha": "46f5379ae5c2f84aae72762e2435a3f09e67212a5951dc20e6335dbf5a4ce7d4"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1328100,
+        "sends": 7756,
+        "sha": "aadd9786b39067770c1f95a921efc1d6b1221d44270862907d24f9e64fcee471"
+      }
+    },
+    {
+      "H": {
+        "joint": 51,
+        "max_ns": 1809100,
+        "sends": 7533,
+        "sha": "1765bf70d35887787fa7df07a6d292b0e63bf36c6998a92241f5833dfb0c2afb"
+      },
+      "L": {
+        "joint": 45,
+        "max_ns": 1824400,
+        "sends": 7552,
+        "sha": "59d5dcdcbcdb42c6c9e438db1bd09d7534bd2ab47ffa966bb589e69992c607f4"
+      },
+      "R": {
+        "joint": 43,
+        "max_ns": 1711200,
+        "sends": 7574,
+        "sha": "364da004b3b45a3f3eeb824596723b1a156b1386f83854719c1f40a596a308f5"
+      }
+    },
+    {
+      "H": {
+        "joint": 60,
+        "max_ns": 2172100,
+        "sends": 7546,
+        "sha": "d7279145e573d795d3334ba56d2ae567b29052a3182ef815bb18278cccf65e24"
+      },
+      "L": {
+        "joint": 57,
+        "max_ns": 1769400,
+        "sends": 7559,
+        "sha": "16190d7ea646a57fe85a6ea76a0a5bd6fc153fdf6be00df463d556b50c7ec899"
+      },
+      "R": {
+        "joint": 55,
+        "max_ns": 1875800,
+        "sends": 7576,
+        "sha": "cfe7b2d20cb746134e4b6abd83f64db8ae2248f8f495dbd1e6cb6f1c9ef7f0c4"
+      }
+    },
+    {
+      "H": {
+        "joint": 61,
+        "max_ns": 2131100,
+        "sends": 7513,
+        "sha": "5c423bc9908d9bc3b21c45b49f020d06874dd7059353cc50629094ca75f741d0"
+      },
+      "L": {
+        "joint": 55,
+        "max_ns": 3018600,
+        "sends": 7530,
+        "sha": "4f22dd1f84610d3f89e0d25dcf39431bdeb2274af24d57d3bcec9120c8a72933"
+      },
+      "R": {
+        "joint": 52,
+        "max_ns": 1886600,
+        "sends": 7546,
+        "sha": "9dd60cc9c5bd4c1cc6c0c517590617cc95500ea20f54b80bc1e2288d6cc037e8"
+      }
+    },
+    {
+      "H": {
+        "joint": 48,
+        "max_ns": 1352000,
+        "sends": 7639,
+        "sha": "9b51fd5efbc8f435840ac678ae7b89a0064f955a2acecde793f86d34c0fef81f"
+      },
+      "L": {
+        "joint": 45,
+        "max_ns": 1488600,
+        "sends": 7658,
+        "sha": "714a8c11f422c4171facf18afb2772e051bdcba7e9c3b0e5aa4ae6f88f937cee"
+      },
+      "R": {
+        "joint": 44,
+        "max_ns": 1352800,
+        "sends": 7672,
+        "sha": "0c6c5abe712448b3e5ad94d89ea02f7b81ef8074e8d41c4899005dde6ca1774e"
+      }
+    },
+    {
+      "H": {
+        "joint": 49,
+        "max_ns": 1780200,
+        "sends": 7560,
+        "sha": "8647e86d35e40ebc43fe3d8e846d5303c41bee660c049acf1658ee0420cfa58d"
+      },
+      "L": {
+        "joint": 46,
+        "max_ns": 1214700,
+        "sends": 7573,
+        "sha": "cff0e5e1ef24990cd185cc2c5318cd09e76aa2c432d091f2dda6e56725933f19"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1433500,
+        "sends": 7592,
+        "sha": "0a7502855f4b8a2fc19f3b31d641bbccd4a441b395b465571be37f61e0911b94"
+      }
+    },
+    {
+      "H": {
+        "joint": 66,
+        "max_ns": 1377900,
+        "sends": 7820,
+        "sha": "0818f11dea41d5233468eebf3de7c69baceede971a537205b18770f856a17383"
+      },
+      "L": {
+        "joint": 61,
+        "max_ns": 1385900,
+        "sends": 7834,
+        "sha": "7bc45e9c825805801109935e8221fcf6c56ede08f40bcc244d8001ba9e5cb7e9"
+      },
+      "R": {
+        "joint": 58,
+        "max_ns": 1434500,
+        "sends": 7861,
+        "sha": "593ecec8aad0e261eb8c5b4afb92554fb2d2c0becb489540b6d05d1f5cac9320"
+      }
+    },
+    {
+      "H": {
+        "joint": 58,
+        "max_ns": 1774200,
+        "sends": 7681,
+        "sha": "7cd85b1fe8744de372a72e56bee27d61f27115b2670689c52a1c4d2080978a1f"
+      },
+      "L": {
+        "joint": 54,
+        "max_ns": 1808300,
+        "sends": 7701,
+        "sha": "71f1aaf76f20306809a6261cc0300c116585ef58cf10a7693358a83d9526bbe1"
+      },
+      "R": {
+        "joint": 53,
+        "max_ns": 1919600,
+        "sends": 7720,
+        "sha": "60b6c78c8ff5336f676b58bde6de51ed7931791a5de3579ea036f59cd13d8227"
+      }
+    },
+    {
+      "H": {
+        "joint": 66,
+        "max_ns": 1939600,
+        "sends": 7546,
+        "sha": "50a5728400b56fdc53cbdaa213e0b6200f0e5ff2fa955cd587fc6606780fe547"
+      },
+      "L": {
+        "joint": 64,
+        "max_ns": 2024300,
+        "sends": 7559,
+        "sha": "98ce3b2ba5a828f1c1ef464c3a4783ab874763cffb5e376a701477c9bd811fa1"
+      },
+      "R": {
+        "joint": 60,
+        "max_ns": 1771100,
+        "sends": 7577,
+        "sha": "8a495b275eb5abcecb37de659d219ad6d1445385fbd6b085947439b98788259a"
+      }
+    },
+    {
+      "H": {
+        "joint": 56,
+        "max_ns": 1197100,
+        "sends": 7436,
+        "sha": "c12a75cbc8f727711d4b8d8d6247d4649cc247baa0c5335b2bf8a43e72e1075d"
+      },
+      "L": {
+        "joint": 49,
+        "max_ns": 1376300,
+        "sends": 7454,
+        "sha": "9119aa2691cb8e414feeda3372c2a68a993a5e66e30e8009588f05de85f444fb"
+      },
+      "R": {
+        "joint": 48,
+        "max_ns": 1386900,
+        "sends": 7473,
+        "sha": "6109a36fd4199743d4aaa097aefaf9cf47249b35bdece1d7455091bf9c80566a"
+      }
+    },
+    {
+      "H": {
+        "joint": 46,
+        "max_ns": 1392100,
+        "sends": 7370,
+        "sha": "2a6f8bb34cfbf67bc99182f52801d8f73c848685900ed747e1f57a0560c6efb0"
+      },
+      "L": {
+        "joint": 42,
+        "max_ns": 1234900,
+        "sends": 7381,
+        "sha": "5d2b35eb46a647e7a36565f8256a98d1fc0856f6372e8b24118f7606c24acbf2"
+      },
+      "R": {
+        "joint": 40,
+        "max_ns": 1262600,
+        "sends": 7405,
+        "sha": "95aeed69b5d128d57d77d4b227d8be2ab1a1a199592edf21d856e940831f6007"
+      }
+    },
+    {
+      "H": {
+        "joint": 55,
+        "max_ns": 1204900,
+        "sends": 7493,
+        "sha": "fe482bfbb721c55fcc5efc7f2327c1425a4cb36baac9ab7aaeab63a30ed1e2ac"
+      },
+      "L": {
+        "joint": 50,
+        "max_ns": 1273200,
+        "sends": 7509,
+        "sha": "568ed95b8592aeb3420bd9b93bc2553be6dfd95cadf7c64d0cce61dd78a37256"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1334400,
+        "sends": 7534,
+        "sha": "3c6018f017cedfa89b9b233dcab79f39942da6e37561e105a7e80af2fdc9dcd4"
+      }
+    },
+    {
+      "H": {
+        "joint": 66,
+        "max_ns": 1782200,
+        "sends": 7605,
+        "sha": "8b47655bb720be73e3d69ec28a26c525ffd2c29cae073edc117a442a62ae5196"
+      },
+      "L": {
+        "joint": 56,
+        "max_ns": 1198800,
+        "sends": 7626,
+        "sha": "a617f3c53f76bfe9c4b79ac1851d7c29565befe58438a9912b679bf1c638b1bb"
+      },
+      "R": {
+        "joint": 54,
+        "max_ns": 1198500,
+        "sends": 7645,
+        "sha": "77d69cb021d03c282f7157175f5ce8e01d6d26709df6face4d7299f05346abea"
+      }
+    },
+    {
+      "H": {
+        "joint": 54,
+        "max_ns": 1081200,
+        "sends": 7349,
+        "sha": "3d17b59f34caa3ffedaf03189eb6190cb728cd607344226e719599e93b3074f7"
+      },
+      "L": {
+        "joint": 48,
+        "max_ns": 1177600,
+        "sends": 7363,
+        "sha": "789181208f55e614ed92770c3f95b4f95b8b2ed819fd3ccddca3ddb85dd055eb"
+      },
+      "R": {
+        "joint": 43,
+        "max_ns": 1155500,
+        "sends": 7388,
+        "sha": "92171bcedd28943d8866065d27fdec292786047df03f27e69ea2df89f8281bb9"
+      }
+    },
+    {
+      "H": {
+        "joint": 47,
+        "max_ns": 1756500,
+        "sends": 7387,
+        "sha": "22c0da87cf9191e8323d3dfc42d5863d2703eb24ef4f32fb159ae38473b1d3d5"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1807700,
+        "sends": 7404,
+        "sha": "47658c5d1b8910bc19453f5f72d5b2d748d59badc9f35d2592ee9edc23b6f012"
+      },
+      "R": {
+        "joint": 47,
+        "max_ns": 1738800,
+        "sends": 7422,
+        "sha": "6cfa8d96208fc8fd06cd432aad21894dabeb3e0c90e5d7eac8b2288055f94792"
+      }
+    },
+    {
+      "H": {
+        "joint": 48,
+        "max_ns": 1761900,
+        "sends": 7160,
+        "sha": "4b5758af0f1318b2d158c203ad966cde51e283f1330bf9553f3c0780e2924361"
+      },
+      "L": {
+        "joint": 44,
+        "max_ns": 2028700,
+        "sends": 7178,
+        "sha": "a1a5f6d84f70970108604330d438041dd4bcccb0953f968787c429581fd992d5"
+      },
+      "R": {
+        "joint": 43,
+        "max_ns": 1811700,
+        "sends": 7201,
+        "sha": "f5a533a370a5242dec039773e45f35fe5e05a71ec815eddbdf17dec0a0e49a3e"
+      }
+    },
+    {
+      "H": {
+        "joint": 51,
+        "max_ns": 1291900,
+        "sends": 7811,
+        "sha": "0f3fc129b8bc3f2edc40854e45752c822aef4522136983945d9072af3e9a84f3"
+      },
+      "L": {
+        "joint": 44,
+        "max_ns": 1437900,
+        "sends": 7825,
+        "sha": "eb9e0aac38e3ac7efe894016e2f83850a17afae2023afd5c1cbff8e5c17c4191"
+      },
+      "R": {
+        "joint": 42,
+        "max_ns": 1240600,
+        "sends": 7845,
+        "sha": "ef27150d3720570c5a11a01b192da4381c955c5a272ba5e73470c6bea39a46f5"
+      }
+    },
+    {
+      "H": {
+        "joint": 54,
+        "max_ns": 1216900,
+        "sends": 7707,
+        "sha": "fb8d24566a383cb27ef81ecef923940566c0520ed5c461e57e2f8ee1acfb4d7e"
+      },
+      "L": {
+        "joint": 52,
+        "max_ns": 1404400,
+        "sends": 7718,
+        "sha": "832ae64e66e4bfb1af17259f1ce3f127d9774a06a4e1081a4964de14264227a7"
+      },
+      "R": {
+        "joint": 52,
+        "max_ns": 1275100,
+        "sends": 7742,
+        "sha": "46daf0f5f30b69e39844006716aedd2bc25055399ee8fa7a29ce8d98f780ee88"
+      }
+    },
+    {
+      "H": {
+        "joint": 55,
+        "max_ns": 1555700,
+        "sends": 7593,
+        "sha": "37fe459d5542484bb615b7dfb83b8eb1fa719130391134601cbae60d48d1c491"
+      },
+      "L": {
+        "joint": 53,
+        "max_ns": 1616100,
+        "sends": 7606,
+        "sha": "58b36009c0bab0698bbf338a5ab7db08772dc7119c6839c01bf0c83d95600514"
+      },
+      "R": {
+        "joint": 49,
+        "max_ns": 1291200,
+        "sends": 7628,
+        "sha": "c012f47490117e3ed7c4901947e07b55a894e25e5bb1b58727bd9720ca6f6ed0"
+      }
+    },
+    {
+      "H": {
+        "joint": 62,
+        "max_ns": 1369300,
+        "sends": 7555,
+        "sha": "f498053b9b834048ad0ba7cfcb7bdb5f681fe3af1d03ee9b5756e2e0a4202636"
+      },
+      "L": {
+        "joint": 58,
+        "max_ns": 1475900,
+        "sends": 7566,
+        "sha": "f306a2d9fd6ed75c8c274be4ae46f6d75402f8e632e42c62a91756190919ae75"
+      },
+      "R": {
+        "joint": 57,
+        "max_ns": 1305400,
+        "sends": 7581,
+        "sha": "ef98036fea957f60e80886f4476a8d923ca0c96f6bdd98c26ff400192d6fb26e"
+      }
+    },
+    {
+      "H": {
+        "joint": 62,
+        "max_ns": 1836000,
+        "sends": 7257,
+        "sha": "1cf736b45bef07cbf92350da135b8d0de24aa9c2ec696305a6e4583ba7343efd"
+      },
+      "L": {
+        "joint": 50,
+        "max_ns": 1951200,
+        "sends": 7281,
+        "sha": "bc24a4c70a903261f1a8516963a4156ebfd21efbe34e9aca38e84979914e045c"
+      },
+      "R": {
+        "joint": 48,
+        "max_ns": 2352700,
+        "sends": 7299,
+        "sha": "4ff059c0a388b9e8c52de0a41115aab3388c9e2526dfb863e1ef5994e000f599"
+      }
+    },
+    {
+      "H": {
+        "joint": 63,
+        "max_ns": 1560200,
+        "sends": 7476,
+        "sha": "cd70a4dd02bf7984a3502888c443fc17091e10b7a6bf01ffc124f9c272f2e657"
+      },
+      "L": {
+        "joint": 58,
+        "max_ns": 1365600,
+        "sends": 7486,
+        "sha": "82c8655e63714155b4fae58ab6dbede0c70a2f81d2222b58cb34dfe48f8c3113"
+      },
+      "R": {
+        "joint": 55,
+        "max_ns": 1260700,
+        "sends": 7504,
+        "sha": "be6222cbbe48740a9dc3c2efbd976bcb476630b7129a65fe2fe9bd3f2665eb42"
+      }
+    },
+    {
+      "H": {
+        "joint": 47,
+        "max_ns": 2335200,
+        "sends": 7620,
+        "sha": "7cd2a6b9c2a4b22421a7839192b7d5ce3d5dcee407d1bd65fbff1b999c4708d0"
+      },
+      "L": {
+        "joint": 43,
+        "max_ns": 1798800,
+        "sends": 7641,
+        "sha": "302d7eec8caa608c65435b4be77eaab8d3d199737f6a9adcb3d4214768a02daf"
+      },
+      "R": {
+        "joint": 40,
+        "max_ns": 1830800,
+        "sends": 7661,
+        "sha": "5561dcd4e109089f867d46b8304ef744fb52e543d93d879b60cde5cd21100a0d"
+      }
+    },
+    {
+      "H": {
+        "joint": 52,
+        "max_ns": 1466600,
+        "sends": 7646,
+        "sha": "3517f66f67aca8e710075ae87243260a714017a3e88b7594950e342b2353677a"
+      },
+      "L": {
+        "joint": 49,
+        "max_ns": 1361500,
+        "sends": 7661,
+        "sha": "d1354d5b15343f0324cdd22ae0c391517d1c497855cecd5e687e7e89261ce519"
+      },
+      "R": {
+        "joint": 45,
+        "max_ns": 1449300,
+        "sends": 7676,
+        "sha": "28ab2d5fd0b7930a423fd395dbf4f1c689f66c76e40ea97f0b5a9861bbe7c43f"
+      }
+    },
+    {
+      "H": {
+        "joint": 52,
+        "max_ns": 2161200,
+        "sends": 7507,
+        "sha": "09f705d225b608d83c361d930daf7b316a9dd7f09b6f1f9d779c40f6dcea701a"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1744400,
+        "sends": 7527,
+        "sha": "df7254874544bdbf6a99cc196dccca358b81e048e7afc252a6b060d2f1e5cc4c"
+      },
+      "R": {
+        "joint": 46,
+        "max_ns": 1776500,
+        "sends": 7542,
+        "sha": "3ff564aa3567d6510a5deb902af0d4fc516bdb21aa274c40641c73d0782c016b"
+      }
+    },
+    {
+      "H": {
+        "joint": 68,
+        "max_ns": 1886400,
+        "sends": 7579,
+        "sha": "d263fc8dec1a4f906eca1be4180767b05d54e30de65e30d42f5c6b64e33f0e37"
+      },
+      "L": {
+        "joint": 62,
+        "max_ns": 2291000,
+        "sends": 7596,
+        "sha": "124ae6c4e503c75b31b1b770a6184a4cd0f4bbf92b56297b6321fe576f4a30cd"
+      },
+      "R": {
+        "joint": 62,
+        "max_ns": 2011800,
+        "sends": 7608,
+        "sha": "32bcde050d41797c730e2a4d892876068f0416c78f5012bd3152f54dc80885f1"
+      }
+    },
+    {
+      "H": {
+        "joint": 57,
+        "max_ns": 1387600,
+        "sends": 7512,
+        "sha": "6497bc739f548a261f27ce00ae0244df01ed07115f54dd115c1e1908f092167b"
+      },
+      "L": {
+        "joint": 54,
+        "max_ns": 1634100,
+        "sends": 7528,
+        "sha": "fbeaf5621b0e3b99a47651f87f54f4767e5766514425c0545b9808701388e901"
+      },
+      "R": {
+        "joint": 53,
+        "max_ns": 1317900,
+        "sends": 7546,
+        "sha": "e67f6dd15e13cacb4e3a4e061813605c46a6a76f20d6b483b00f9785b6132d93"
+      }
+    },
+    {
+      "H": {
+        "joint": 52,
+        "max_ns": 1864400,
+        "sends": 7508,
+        "sha": "f142d7a38193cad060a548cbe65b1d29a3e66b0ce83a5ce15b1e27ed09e86972"
+      },
+      "L": {
+        "joint": 45,
+        "max_ns": 1030000,
+        "sends": 7522,
+        "sha": "71e17704ce8e16d76476982fc800844fa97136081c1328bf9d7e88ebe13f277a"
+      },
+      "R": {
+        "joint": 43,
+        "max_ns": 1025600,
+        "sends": 7540,
+        "sha": "8e25a153b3973e8c74220a3ffe9c9035b625f61158540d10d7921669666e5fbd"
+      }
+    },
+    {
+      "H": {
+        "joint": 65,
+        "max_ns": 1768700,
+        "sends": 7740,
+        "sha": "7e72ea74e9428d169a5494e5fea9cb572c1d7313f9266b7d1bf0e09dd5a36af4"
+      },
+      "L": {
+        "joint": 62,
+        "max_ns": 1749700,
+        "sends": 7754,
+        "sha": "fd47feb7eb9e8adb5a1c27670b2bcf3ad3601e07670ca6846544e3df89001e1f"
+      },
+      "R": {
+        "joint": 60,
+        "max_ns": 1713000,
+        "sends": 7779,
+        "sha": "1a3db099eed307535e03aceeba90fa1eb3968ba643ac334efcecea6ac3b2c214"
+      }
+    },
+    {
+      "H": {
+        "joint": 40,
+        "max_ns": 985900,
+        "sends": 7369,
+        "sha": "66dfe90749cade5a15c878c4a208ec2f2e36d1d0a86d07c8bd94227c57c492ec"
+      },
+      "L": {
+        "joint": 42,
+        "max_ns": 919300,
+        "sends": 7383,
+        "sha": "b677a42599f55e9b64c84588cdc5956d7611f49afab899c0014b10961deade4a"
+      },
+      "R": {
+        "joint": 39,
+        "max_ns": 1023900,
+        "sends": 7402,
+        "sha": "44fcd39a4d55cc051d5999404dfcb556fc8de1d273b3ccaf2fbddb4d33f96e53"
+      }
+    },
+    {
+      "H": {
+        "joint": 57,
+        "max_ns": 912000,
+        "sends": 7624,
+        "sha": "653d6c2d89e308b5ac35a1d9a129266e85b48344eab544772940d6b4105fe68c"
+      },
+      "L": {
+        "joint": 54,
+        "max_ns": 908100,
+        "sends": 7642,
+        "sha": "25da5d05bd8109917f5f2367103f8b645d29311fc595e8d31d419b1a0ec44114"
+      },
+      "R": {
+        "joint": 54,
+        "max_ns": 1124400,
+        "sends": 7671,
+        "sha": "3ca1bef1f7d4ca067cf19aba7162ea2f75d715e0cfe8bd2f601181129fc13e69"
+      }
+    },
+    {
+      "H": {
+        "joint": 51,
+        "max_ns": 2151400,
+        "sends": 7399,
+        "sha": "4e2d8fefec58c62da7e8855a62ebb36756009f7c9eb9999d631a774b60e398b1"
+      },
+      "L": {
+        "joint": 47,
+        "max_ns": 1769200,
+        "sends": 7412,
+        "sha": "1d46a1ec50778011d60869e421594d28268d662dcd9ab9e5aa2e97c01db0ae2c"
+      },
+      "R": {
+        "joint": 44,
+        "max_ns": 1951000,
+        "sends": 7428,
+        "sha": "359a0246adce9706f3caab86c09caaeb8fd0b12e6ffd1093b81fcc02a3294534"
+      }
+    },
+    {
+      "H": {
+        "joint": 46,
+        "max_ns": 1833500,
+        "sends": 7797,
+        "sha": "c1504799bb5306c191a66b4af10dd5d8c5c9950072ee3ff72411af90eaf0ff4f"
+      },
+      "L": {
+        "joint": 43,
+        "max_ns": 1454200,
+        "sends": 7809,
+        "sha": "99f9bdcaad4a8ae763933bd1dc87512bcdeaef4303be9e5c97bdffe2d8bc8030"
+      },
+      "R": {
+        "joint": 39,
+        "max_ns": 1528800,
+        "sends": 7829,
+        "sha": "e432a438dccf1288be3e15c8f21c4ba08ac55c37ca97c5651300463ad1d04af1"
+      }
+    },
+    {
+      "H": {
+        "joint": 59,
+        "max_ns": 1581000,
+        "sends": 7529,
+        "sha": "0260305c189b024aeef0e78126602f0b9feadaa15035357aab35c65a7993ed33"
+      },
+      "L": {
+        "joint": 53,
+        "max_ns": 1609200,
+        "sends": 7542,
+        "sha": "7dbc15a23bae087a93e6326c234677383e128b46b03a5550f43afc2dc989255c"
+      },
+      "R": {
+        "joint": 50,
+        "max_ns": 1321900,
+        "sends": 7566,
+        "sha": "c124de14dd25c0bd0160b40415d89411f3050614c393b04dd0ea9134869eedc7"
+      }
+    },
+    {
+      "H": {
+        "joint": 60,
+        "max_ns": 1369400,
+        "sends": 7508,
+        "sha": "886497701583627289344ee5a98ea8728e3332adcf23fe3e82ab6445221dec68"
+      },
+      "L": {
+        "joint": 56,
+        "max_ns": 1713100,
+        "sends": 7527,
+        "sha": "355d85cda224575fe2aeb564e0769098c1756139675f06a7f58bf3528b46368f"
+      },
+      "R": {
+        "joint": 48,
+        "max_ns": 1608900,
+        "sends": 7548,
+        "sha": "1c91cf800aeaa451abfa72107c53ddcfcd9a2bc0771355127f33598a30c1a987"
+      }
+    },
+    {
+      "H": {
+        "joint": 58,
+        "max_ns": 1572700,
+        "sends": 7628,
+        "sha": "53735c79964c6bc21dc9d9846b65f24a679a8ceee304b170efaece0eb57bd927"
+      },
+      "L": {
+        "joint": 58,
+        "max_ns": 1565200,
+        "sends": 7646,
+        "sha": "2bf133899d248b36736ca36b8a26b8ded32f44af81b1ca092bb92916b7e71cce"
+      },
+      "R": {
+        "joint": 53,
+        "max_ns": 1606500,
+        "sends": 7671,
+        "sha": "93e0f1cd00335ef511c9379f6c813e933d5b8da5e3833307aa89473cac5b8fbb"
+      }
+    }
+  ],
+  "metadata": {
+    "clock": "perf_counter_ns",
+    "numpy": "2.5.4",
+    "os": "Windows",
+    "pre_ms": 58.0122,
+    "processor": "Intel(R) Core(TM) Ultra 9 275HX",
+    "python": "3.13.7"
+  },
+  "results": {
+    "H": {
+      "all": {
+        "max_us": 2387.0,
+        "mean_us": 1.6280268669128417,
+        "n": 3145728,
+        "p99_us": 6.6
+      },
+      "at_least_10ms": 0,
+      "inactive": {
+        "max_us": 153.2,
+        "mean_us": 0.3513304400168212,
+        "n": 2546789,
+        "p99_us": 1.2
+      },
+      "joint": {
+        "max_us": 2387.0,
+        "mean_us": 590.3549971444888,
+        "n": 3502,
+        "p99_us": 1779.0
+      },
+      "missed_reserve": 0,
+      "missed_service": 0,
+      "ordinary": {
+        "max_us": 247.9,
+        "mean_us": 3.6261468467696836,
+        "n": 595437,
+        "p99_us": 8.6
+      },
+      "rounds": [
+        {
+          "max_us": 108.6,
+          "mean_us": 0.45084400177001954,
+          "n": 524288,
+          "p99_us": 2.3
+        },
+        {
+          "max_us": 130.1,
+          "mean_us": 0.580659294128418,
+          "n": 524288,
+          "p99_us": 3.6
+        },
+        {
+          "max_us": 126.7,
+          "mean_us": 0.7900007247924805,
+          "n": 524288,
+          "p99_us": 4.6
+        },
+        {
+          "max_us": 247.9,
+          "mean_us": 1.038802719116211,
+          "n": 524288,
+          "p99_us": 5.5
+        },
+        {
+          "max_us": 1156.4,
+          "mean_us": 2.0758903503417967,
+          "n": 524288,
+          "p99_us": 6.9
+        },
+        {
+          "max_us": 2387.0,
+          "mean_us": 4.831964111328125,
+          "n": 524288,
+          "p99_us": 9.1
+        }
+      ],
+      "setup": {
+        "max_us": 325.2,
+        "mean_us": 3.322138023376465,
+        "n": 524288,
+        "p99_us": 5.4
+      },
+      "slot6": {
+        "max_us": 2387.0,
+        "mean_us": 4.831964111328125,
+        "n": 524288,
+        "p99_us": 9.1
+      },
+      "slot6first": {
+        "max_us": 1968.0,
+        "mean_us": 5.241802978515625,
+        "n": 65536,
+        "p99_us": 9.4
+      }
+    },
+    "L": {
+      "all": {
+        "max_us": 3018.6,
+        "mean_us": 1.590364106496175,
+        "n": 3145728,
+        "p99_us": 6.6
+      },
+      "at_least_10ms": 0,
+      "inactive": {
+        "max_us": 224.5,
+        "mean_us": 0.3534718423866288,
+        "n": 2546789,
+        "p99_us": 1.2
+      },
+      "joint": {
+        "max_us": 3018.6,
+        "mean_us": 585.4735709895514,
+        "n": 3254,
+        "p99_us": 1742.6
+      },
+      "missed_reserve": 0,
+      "missed_service": 0,
+      "ordinary": {
+        "max_us": 178.1,
+        "mean_us": 3.6890364874052564,
+        "n": 595685,
+        "p99_us": 8.8
+      },
+      "rounds": [
+        {
+          "max_us": 224.5,
+          "mean_us": 0.453306770324707,
+          "n": 524288,
+          "p99_us": 2.3
+        },
+        {
+          "max_us": 113.8,
+          "mean_us": 0.584469985961914,
+          "n": 524288,
+          "p99_us": 3.7
+        },
+        {
+          "max_us": 123.2,
+          "mean_us": 0.8393039703369141,
+          "n": 524288,
+          "p99_us": 5.2
+        },
+        {
+          "max_us": 567.0,
+          "mean_us": 1.057052230834961,
+          "n": 524288,
+          "p99_us": 5.6
+        },
+        {
+          "max_us": 1194.0,
+          "mean_us": 1.9588712692260741,
+          "n": 524288,
+          "p99_us": 7.0
+        },
+        {
+          "max_us": 3018.6,
+          "mean_us": 4.6491804122924805,
+          "n": 524288,
+          "p99_us": 9.3
+        }
+      ],
+      "setup": {
+        "max_us": 265.2,
+        "mean_us": 3.341060447692871,
+        "n": 524288,
+        "p99_us": 6.0
+      },
+      "slot6": {
+        "max_us": 3018.6,
+        "mean_us": 4.6491804122924805,
+        "n": 524288,
+        "p99_us": 9.3
+      },
+      "slot6first": {
+        "max_us": 2291.0,
+        "mean_us": 5.066445922851562,
+        "n": 65536,
+        "p99_us": 9.7
+      }
+    },
+    "R": {
+      "all": {
+        "max_us": 2352.7,
+        "mean_us": 1.5393489519755046,
+        "n": 3145728,
+        "p99_us": 6.5
+      },
+      "at_least_10ms": 0,
+      "inactive": {
+        "max_us": 198.1,
+        "mean_us": 0.3501362303669444,
+        "n": 2546789,
+        "p99_us": 1.1
+      },
+      "joint": {
+        "max_us": 2352.7,
+        "mean_us": 579.0980576238264,
+        "n": 3089,
+        "p99_us": 1713.1
+      },
+      "missed_reserve": 0,
+      "missed_service": 0,
+      "ordinary": {
+        "max_us": 295.6,
+        "mean_us": 3.6281213392632377,
+        "n": 595850,
+        "p99_us": 8.5
+      },
+      "rounds": [
+        {
+          "max_us": 198.1,
+          "mean_us": 0.4484844207763672,
+          "n": 524288,
+          "p99_us": 2.3
+        },
+        {
+          "max_us": 96.9,
+          "mean_us": 0.5759971618652344,
+          "n": 524288,
+          "p99_us": 3.6
+        },
+        {
+          "max_us": 156.1,
+          "mean_us": 0.8065656661987305,
+          "n": 524288,
+          "p99_us": 4.7
+        },
+        {
+          "max_us": 539.7,
+          "mean_us": 1.0453372955322267,
+          "n": 524288,
+          "p99_us": 5.4
+        },
+        {
+          "max_us": 1061.8,
+          "mean_us": 1.9396865844726563,
+          "n": 524288,
+          "p99_us": 6.7
+        },
+        {
+          "max_us": 2352.7,
+          "mean_us": 4.420022583007812,
+          "n": 524288,
+          "p99_us": 8.8
+        }
+      ],
+      "setup": {
+        "max_us": 248.4,
+        "mean_us": 3.3075929641723634,
+        "n": 524288,
+        "p99_us": 5.1
+      },
+      "slot6": {
+        "max_us": 2352.7,
+        "mean_us": 4.420022583007812,
+        "n": 524288,
+        "p99_us": 8.8
+      },
+      "slot6first": {
+        "max_us": 1998.9,
+        "mean_us": 4.875508117675781,
+        "n": 65536,
+        "p99_us": 9.3
+      }
+    }
+  }
+}

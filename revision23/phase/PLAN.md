@@ -1,0 +1,5 @@
+# Exploratory 1 ms phase sweep
+
+This is a follow-up to the coarse actuator checks. The preselected phases spaced by 5 ms all missed the strict violation for the 21 ms example. For the same recorded link 5 and word 1 only, take every integer phase from 0 to period minus 1 at 5, 10 and 20 ms. Test the prediction that exactly one phase per period exposes the delay in commands. Measure body speed lags separately. Do not change the 20 ms tolerance.
+
+Reuse the 15-lane world with a 1 ms physics step. In each run, five consecutive phases occupy five independent triples of A, H and a coasting control. Hold initial velocity and acceleration constant across all runs. Use the same cruise calibration, one second of run-in and control law through 5.5 s after the common origin. Verify every logged command. Check the three speed criteria for sensitivity. A short pilot may diagnose contact, sampling or binding errors. No population inference from deliberately selected examples. Recordings are technical comparisons only.
