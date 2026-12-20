@@ -3,28 +3,28 @@
 **Zhijie Da · Mingxuan Li · Xutong Zeng**  
 College of Elite Engineers, Hunan University
 
-**Manuscript v2.5 · Replication package v1.3.0**
+**Manuscript v2.6 · Replication package v1.3.1**
 
 A forecast that hardly changes the current braking plan can still protect a later omission. This repository tests when a sender without acknowledgments can skip that forecast. We compare the first braking or clearance event with full transmission on the same erasure sequence.
 
-[Download v1.3.0](https://github.com/Daa904/robot-braking-forecast-suppression/archive/refs/tags/v1.3.0.zip) · [Proof and comparison guide](revision25/README.md) · [Simulation guide](revision24/README.md) · [Citation](CITATION.cff) · [Data license](DATA-LICENSE.md)
+[Download v1.3.1](https://github.com/Daa904/robot-braking-forecast-suppression/archive/refs/tags/v1.3.1.zip) · [Interval C and clearance](revision26/README.md) · [Proof and comparison guide](revision25/README.md) · [Simulation guide](revision24/README.md) · [Citation](CITATION.cff) · [Data license](DATA-LICENSE.md)
 
 ## Check Table I and Fig. 2
 
 Extract the release to a short path. Run from the repository root with **Python 3.13.7**, UTF-8 and assertions enabled. These commands use the standard library.
 
 ~~~sh
-python -B -X utf8 revision25/verify.py
+python -B -X utf8 revision26/verify.py
 python -B -X utf8 revision23/verify.py --summary-only
 ~~~
 
-The first command recomputes Table I, verifies the F and L means, checks the stored Fig. 2 records and tests the 3,246 event polynomials with a single guard. The second checks the underlying paired data and intervals.
+The first command recomputes Table I, verifies the F and L means, checks the stored Fig. 2 records and tests the 3,246 event polynomials with a single guard. It then checks the risk equations at both ends of interval C, the inclusion of 9,366 events in the larger family of 18,306 and the strict clearance threshold in (10). The last line reads `PASS manuscript v2.6 / replication package v1.3.1`. The second command checks the underlying paired data and intervals.
 
 With [NumPy 2.5.4](requirements.txt), the following commands also rebuild the [Fig. 2 certificate](replication/core/实验结果/随机分区36/certificate.json). The last command includes all earlier checks in the same script and checks the 213,192 Bernstein coefficients from Section V-B.
 
 ~~~sh
-python -B -X utf8 revision25/verify.py --figure
-python -B -X utf8 revision25/verify.py --all
+python -B -X utf8 revision26/verify.py --figure
+python -B -X utf8 revision26/verify.py --all
 ~~~
 
 The [step-by-step interval C example](revision25/README.md#fig-2-and-the-interval-c-calculation) explains how 25,493 record–comparator pairs reduce to 57 cases that need state tests. The 12,395 pairs in Table I arise from a different calculation at the fixed design point.
@@ -75,10 +75,10 @@ The [original archive guide](replication/00-START.md) also covers further result
 
 ## Scope and provenance
 
-The guarantee applies to first-event timing. It supplies neither a collision-safety certificate nor a hardware deadline. Large groups are numerical simulations. The [Webots instructions](revision23/README.md#replay-the-two-webots-experiments) cover earlier fixed-onset runs. Version 1.3.0 adds proof checks and documentation only.
+The guarantee applies to first-event timing. It supplies neither a collision-safety certificate nor a hardware deadline. Large groups are numerical simulations. The [Webots instructions](revision23/README.md#replay-the-two-webots-experiments) cover earlier fixed-onset runs. Version 1.3.1 clarifies the proof and adds exact checks. The simulation data are unchanged.
 
-[revision25](revision25/) extends [v1.2.0 for manuscript v2.4](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.2.0). All files under [revision24](revision24/), [revision23](revision23/) and [replication](replication/) are unchanged. The latter holds the 1,581 files from [v1.0.0](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.0.0). Older labels refer to their original studies. Some experiment plans are in Chinese.
+[revision26](revision26/) extends [v1.3.0 for manuscript v2.5](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.0). All files under [revision25](revision25/), [revision24](revision24/), [revision23](revision23/) and [replication](replication/) are unchanged. The latter holds the 1,581 files from [v1.0.0](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.0.0). Older labels refer to their original studies. Some experiment plans are in Chinese.
 
 ## Reuse
 
-Cite the [versioned release](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.0). Code and documentation use [MIT](LICENSE). Simulation data and stored measurements use [CC BY 4.0](DATA-LICENSE.md).
+Cite the [versioned release](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.1). Code and documentation use [MIT](LICENSE). Simulation data and stored measurements use [CC BY 4.0](DATA-LICENSE.md).

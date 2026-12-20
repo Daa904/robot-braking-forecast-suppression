@@ -4,5 +4,6 @@ replication/** -text -ident -filter -export-subst
 revision23/** -text -ident -filter -export-subst
 revision24/** -text -ident -filter -export-subst
 revision25/** -text -ident -filter -export-subst
+revision26/** -text -ident -filter -export-subst
 *.gz binary
 *.z binary

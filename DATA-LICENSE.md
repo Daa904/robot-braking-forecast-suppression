@@ -4,6 +4,6 @@ The simulation results, event records, stored parameters and associated metadata
 
 When sharing the data, credit the creators, link to the source and license, and indicate any changes. Suggested attribution follows.
 
-> Zhijie Da, Mingxuan Li and Xutong Zeng (2026). Simulation data for *Causal Forecast Suppression for Robot Braking over Erasure Channels*, [v1.3.0](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.0). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Zhijie Da, Mingxuan Li and Xutong Zeng (2026). Simulation data for *Causal Forecast Suppression for Robot Braking over Erasure Channels*, [v1.3.1](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.1). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The [MIT license](LICENSE) covers code and documentation. No rights to the manuscript or third-party software are granted here.
