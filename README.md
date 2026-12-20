@@ -3,13 +3,19 @@
 **Zhijie Da · Mingxuan Li · Xutong Zeng**  
 College of Elite Engineers, Hunan University
 
-**Manuscript v2.8 · Replication package v1.3.1**
+**Manuscript v2.9 · Replication package v1.3.1**
 
 A forecast that hardly changes the current braking plan can still protect a later omission. This repository tests when a sender without acknowledgments can skip that forecast. We compare the first braking or clearance event with full transmission on the same erasure sequence.
 
 [Download v1.3.1](https://github.com/Daa904/robot-braking-forecast-suppression/archive/refs/tags/v1.3.1.zip) · [Interval C and clearance](revision26/README.md) · [Proof and comparison guide](revision25/README.md) · [Simulation guide](revision24/README.md) · [Citation](CITATION.cff) · [Data license](DATA-LICENSE.md)
 
-## Manuscript v2.8
+## Manuscript v2.9
+
+Use the same v1.3.1 inputs and commands for v2.9 and v2.8. The 3% corner test covers **six-slot violation events of the form (10)**. Every such event requires at least one omitted forecast to be delivered. For comparison, losing the first three forecasts has probability pα², which rises from 2.45% to 4.5125% as persistence increases from 70% to 95% at 5% marginal loss. This event includes the all-erased sequence and falls outside (10).
+
+The [matched comparison](#matched-comparison) separates delays from inputs above the risk cap. The [count check](#greedy-counts-by-prefix-minimum) counts all full inputs attaining an expected ratio of 12/7.
+
+### Manuscript v2.8
 
 The [v1.3.1 archive](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.1) carries the title of manuscript v2.6, *Causal Forecast Suppression for Robot Braking over Erasure Channels*. The revised v2.6 and v2.7 manuscripts differ only in title. Version 2.8 uses the same simulations, channel laws and three tables. It clarifies the comparator and group assumptions and breaks down the original transmission counts by prefix minimum.
 
@@ -61,7 +67,9 @@ H incurred the lowest average cost here. L paid **0.204%** more than H while low
 
 ## Greedy counts by prefix minimum
 
-Here M is the minimum for the full six-slot prefix. H missed M on 420 of 181,991 inputs with positive M. The three cases where H used twice M all had M = 2. On the 420 misses L saved 156/7 expected transmissions in total. Elsewhere it added 7,051/7. The net difference is 985 extra transmissions. These groups are retrospective. The sender cannot use membership to choose its action.
+Here M is the minimum for the full six-slot prefix. H missed M on 420 of 181,991 inputs with positive M. On the 420 misses L saved 156/7 expected transmissions in total. Elsewhere it added 7,051/7. The net difference is 985 extra transmissions. These groups are retrospective. The sender cannot use membership to choose its action.
+
+L attained the expected ratio 12/7 on **29** full inputs with positive M. The three on which H used twice M had M = 2. For each, the seven equally likely labels cost 2, 2, 4, 4, 4, 4 and 4 transmissions. Dividing the mean of 24/7 by 2 gives 12/7. On the other 26, M = 1 and H sent once.
 
 <details>
 <summary>Recompute the breakdown from the v1.3.1 files</summary>
@@ -81,6 +89,8 @@ from common import sim, old, rep, seed
 
 misses = Counter()
 totals = Counter()
+tight = Counter()
+double_ids = []
 for i in range(64):
     visible, _ = sim.generate(seed(i))
     table, _ = rep.schedules(visible, old.entries(visible), True)
@@ -91,14 +101,25 @@ for i in range(64):
     cost7 = 2*x + labels*y + (5-labels)*h
     assert np.all((m <= h) & (h <= 2*m))
     assert np.all((7*m <= cost7) & (cost7 <= 12*m))
+    doubles = (m > 0) & (h == 2*m)
+    at_bound = (m > 0) & (cost7 == 12*m)
+    tight.update((int(m[j]), int(h[j])) for j in np.flatnonzero(at_bound))
+    for j in np.flatnonzero(doubles):
+        assert m[j] == 2 and h[j] == 4 and cost7[j] == 24
+        assert (int(x[j]), int(y[j]), int(labels[j])) == (2, 4, 0)
+        double_ids.append((i, int(j)))
     extra = cost7 - 7*h
     missed = h > m
     misses.update(map(int, m[missed]))
     totals.update(inputs=m.size, positive=int((m > 0).sum()),
-                  double=int(((m > 0) & (h == 2*m)).sum()),
+                  double=int(doubles.sum()),
                   on_misses=int(extra[missed].sum()),
                   elsewhere=int(extra[~missed].sum()))
 
+assert tight == {(1, 1): 26, (2, 4): 3}
+assert double_ids == [(11, 5005), (18, 8181), (60, 4627)]
+print("Tight cases by (M, H):", tight)
+print("H = 2M, M > 0 (zero-based batch, index):", double_ids)
 assert misses == {2: 203, 3: 217}
 assert totals == dict(inputs=524288, positive=181991, double=3,
                       on_misses=-156, elsewhere=7051)
