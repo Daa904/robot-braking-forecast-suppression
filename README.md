@@ -1,13 +1,26 @@
-# Causal Forecast Suppression for Robot Braking over Erasure Channels
+# Prefix Optimality and Tight Competitive Ratios for Forecast Suppression over Erasure Channels
 
 **Zhijie Da · Mingxuan Li · Xutong Zeng**  
 College of Elite Engineers, Hunan University
 
-**Manuscript v2.6 · Replication package v1.3.1**
+**Manuscript v2.8 · Replication package v1.3.1**
 
 A forecast that hardly changes the current braking plan can still protect a later omission. This repository tests when a sender without acknowledgments can skip that forecast. We compare the first braking or clearance event with full transmission on the same erasure sequence.
 
 [Download v1.3.1](https://github.com/Daa904/robot-braking-forecast-suppression/archive/refs/tags/v1.3.1.zip) · [Interval C and clearance](revision26/README.md) · [Proof and comparison guide](revision25/README.md) · [Simulation guide](revision24/README.md) · [Citation](CITATION.cff) · [Data license](DATA-LICENSE.md)
+
+## Manuscript v2.8
+
+The [v1.3.1 archive](https://github.com/Daa904/robot-braking-forecast-suppression/releases/tag/v1.3.1) carries the title of manuscript v2.6, *Causal Forecast Suppression for Robot Braking over Erasure Channels*. The revised v2.6 and v2.7 manuscripts differ only in title. Version 2.8 uses the same simulations, channel laws and three tables. It clarifies the comparator and group assumptions and breaks down the original transmission counts by prefix minimum.
+
+| What to check | What the check does |
+| --- | --- |
+| Table I, Fig. 2 and the six-slot risk test | `python -B -X utf8 revision26/verify.py --all` recomputes the enumeration, interval certificate and threshold checks. |
+| Table II and Fig. 3 | `python -B -X utf8 revision23/verify.py --all --jobs 2` regenerates the 64 main batches and reanalyzes stored Webots traces. `python -B -X utf8 revision24/verify.py --all --jobs 2` also checks F, including calibration and the separate 32 batches. |
+| Table III and actuator timing | The checks use archived desktop timing results and actuator records. New hardware timings and new physics runs require separate [measurement and replay steps](revision23/README.md). |
+| Fig. 4 and Proposition 3 | In [41-summary.csv](replication/core/data/41-summary.csv), select `fresh`, 1,024 robots. Use `same` for the incremental comparison and `unlim` for the counterfactual. From `replication/core/src`, run `python -B -X utf8 -m revision18.joint_limit` for the omission limits. Use the range results for the whole channel rectangle. |
+
+The [post hoc breakdown](#greedy-counts-by-prefix-minimum) below uses only files in the tagged archive. No new input is drawn for this comparison.
 
 ## Check Table I and Fig. 2
 
@@ -46,6 +59,56 @@ The last column uses the six-slot assumptions and a fixed input chosen before th
 
 H incurred the lowest average cost here. L paid **0.204%** more than H while lowering the worst-case expected ratio by **14.29%**. F and L had equal expected counts on the separate calibration set. On the main replay F used slightly fewer sends and had slightly lower mean risk. L has the stronger worst-case ratio. The [additional 32 batches](revision24/results/fixed-fresh.json) cover 262,144 approaches with separate seeds. They show the same direction for both means and are excluded from Table II. These exploratory differences do not establish statistical superiority.
 
+## Greedy counts by prefix minimum
+
+Here M is the minimum for the full six-slot prefix. H missed M on 420 of 181,991 inputs with positive M. The three cases where H used twice M all had M = 2. On the 420 misses L saved 156/7 expected transmissions in total. Elsewhere it added 7,051/7. The net difference is 985 extra transmissions. These groups are retrospective. The sender cannot use membership to choose its action.
+
+<details>
+<summary>Recompute the breakdown from the v1.3.1 files</summary>
+
+With NumPy installed, run the following Python code from the archive root. It only regenerates the original schedules and prints counts. The signed differences are in units of one seventh of a transmission.
+
+~~~python
+import sys
+from pathlib import Path
+from collections import Counter
+from fractions import Fraction
+
+import numpy as np
+
+sys.path.insert(0, str(Path("revision23").resolve()))
+from common import sim, old, rep, seed
+
+misses = Counter()
+totals = Counter()
+for i in range(64):
+    visible, _ = sim.generate(seed(i))
+    table, _ = rep.schedules(visible, old.entries(visible), True)
+    _, _, H, H2, H3, labels, *mins = table.T
+    m = mins[-1].astype(np.int64)
+    h, x, y = (old.POP[b].astype(np.int64) for b in (H, H2, H3))
+    # Seven equiprobable labels. Use signed integers before subtraction.
+    cost7 = 2*x + labels*y + (5-labels)*h
+    assert np.all((m <= h) & (h <= 2*m))
+    assert np.all((7*m <= cost7) & (cost7 <= 12*m))
+    extra = cost7 - 7*h
+    missed = h > m
+    misses.update(map(int, m[missed]))
+    totals.update(inputs=m.size, positive=int((m > 0).sum()),
+                  double=int(((m > 0) & (h == 2*m)).sum()),
+                  on_misses=int(extra[missed].sum()),
+                  elsewhere=int(extra[~missed].sum()))
+
+assert misses == {2: 203, 3: 217}
+assert totals == dict(inputs=524288, positive=181991, double=3,
+                      on_misses=-156, elsewhere=7051)
+print(misses, totals)
+print("Net additional sends by L:",
+      Fraction(totals["on_misses"] + totals["elsewhere"], 7))
+~~~
+
+</details>
+
 ## Replay the simulations
 
 Use [NumPy 2.5.4](requirements.txt) in an isolated Python environment. These numerical checks run offline and do not start a simulator. Reduce the worker count on smaller machines.
@@ -69,9 +132,9 @@ python -B -X utf8 replication/verify-all.py --all --jobs 2
 | Section V-C, Table II | [Original baselines](revision23/results/tables/baseline.csv) · [Calibration](revision24/results/fixed-dev.json) · [F and its controls](revision24/results/fixed-history.json) |
 | Section V-C, Table III | [Measured timing](revision23/results/runtime.json) · [Box audit](revision23/results/tables/boxstress.csv) |
 | Section V-D, tails and actuation | [Conditional delays](revision24/results/numbers.json) · [5 ms grid](revision23/actuator/tables/delays.csv) · [1 ms sweep](revision23/phase/tables/delays.csv) |
-| Section V-E, group cap | [Joint limit](replication/core/src/revision18/joint_limit.py) · [Matched totals](replication/fresh/absolute.csv) · [Paired intervals](replication/fresh/intervals.csv) · [Bit flips](revision23/results/bit/bit-sweep.csv) |
+| Section V-E, group cap | [Joint limit](replication/core/src/revision18/joint_limit.py) · [Admission comparisons](replication/core/data/41-summary.csv) · [Joint witness assumptions](replication/core/实验结果/车组上限42/方案.md) |
 
-The [original archive guide](replication/00-START.md) also covers further results on [word disagreement](replication/curve/breakpoints.csv) and [extremal couplings](replication/range/data/summary.csv). For the one-bit comparison in the article select `robots=1024` and `law=ind` in the paired intervals.
+The [original archive guide](replication/00-START.md) also covers [word disagreement](replication/curve/breakpoints.csv) and [extremal couplings](replication/range/data/summary.csv). The one-bit experiment is retained as an archived extension. See [matched totals](replication/fresh/absolute.csv), [paired intervals](replication/fresh/intervals.csv) with `robots=1024` and `law=ind`, and [bit flips](revision23/results/bit/bit-sweep.csv).
 
 ## Scope and provenance
 
